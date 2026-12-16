@@ -1,0 +1,366 @@
+[
+  {
+    "round": 1,
+    "type": "Regular",
+    "target_hp": 500,
+    "actual_hp": 508,
+    "ids": [
+      7,
+      10,
+      6
+    ],
+    "names": [
+      "Aerouge",
+      "Mi'ihen Fang",
+      "Gandarewa"
+    ],
+    "ap": 144,
+    "event": "Aeon trial",
+    "rule": "Win using an aeon if available."
+  },
+  {
+    "round": 2,
+    "type": "Regular",
+    "target_hp": 661,
+    "actual_hp": 670,
+    "ids": [
+      1,
+      36,
+      29
+    ],
+    "names": [
+      "Raldo",
+      "Buer",
+      "Simurgh"
+    ],
+    "ap": 160,
+    "event": "Iron wall",
+    "rule": "Use defensive actions before attacking."
+  },
+  {
+    "round": 3,
+    "type": "Regular",
+    "target_hp": 873,
+    "actual_hp": 915,
+    "ids": [
+      77,
+      16,
+      77
+    ],
+    "names": [
+      "Yellow Element",
+      "Water Flan",
+      "Yellow Element"
+    ],
+    "ap": 20,
+    "event": "Aeon trial",
+    "rule": "Win using an aeon if available."
+  },
+  {
+    "round": 4,
+    "type": "Regular",
+    "target_hp": 1154,
+    "actual_hp": 1190,
+    "ids": [
+      78,
+      12,
+      12
+    ],
+    "names": [
+      "White Element",
+      "Snow Wolf",
+      "Snow Wolf"
+    ],
+    "ap": 620,
+    "event": "Physical only",
+    "rule": "Only physical attacks deal damage."
+  },
+  {
+    "round": 5,
+    "type": "Boss",
+    "target_hp": 1525,
+    "actual_hp": 3000,
+    "ids": [
+      102
+    ],
+    "names": [
+      "Sinspawn Geneaux"
+    ],
+    "ap": 48,
+    "event": "Iron wall",
+    "rule": "Use defensive actions before attacking."
+  },
+  {
+    "round": 6,
+    "type": "Regular",
+    "target_hp": 2016,
+    "actual_hp": 1910,
+    "ids": [
+      18,
+      18,
+      4
+    ],
+    "names": [
+      "Snow Flan",
+      "Snow Flan",
+      "Mafdet"
+    ],
+    "ap": 396,
+    "event": "Normal battle",
+    "rule": "No extra rules."
+  },
+  {
+    "round": 7,
+    "type": "Regular",
+    "target_hp": 2664,
+    "actual_hp": 2530,
+    "ids": [
+      39,
+      27,
+      246
+    ],
+    "names": [
+      "Ragora",
+      "Yowie",
+      "Swamp Mafdet"
+    ],
+    "ap": 1070,
+    "event": "Duel",
+    "rule": "Only one character deals damage."
+  },
+  {
+    "round": 8,
+    "type": "Regular",
+    "target_hp": 3521,
+    "actual_hp": 4130,
+    "ids": [
+      91,
+      20,
+      19
+    ],
+    "names": [
+      "Mech Guard",
+      "Flame Flan",
+      "Ice Flan"
+    ],
+    "ap": 1090,
+    "event": "No items",
+    "rule": "Win without items."
+  },
+  {
+    "round": 9,
+    "type": "Regular",
+    "target_hp": 4654,
+    "actual_hp": 4676,
+    "ids": [
+      51,
+      209,
+      209
+    ],
+    "names": [
+      "Phlegyas",
+      "Larva",
+      "Larva"
+    ],
+    "ap": 1174,
+    "event": "Duel",
+    "rule": "Only one character deals damage."
+  },
+  {
+    "round": 10,
+    "type": "Boss",
+    "target_hp": 6151,
+    "actual_hp": 9999,
+    "ids": [
+      134
+    ],
+    "names": [
+      "Biran Ronso"
+    ],
+    "ap": 4500,
+    "event": "Physical only",
+    "rule": "Only physical attacks deal damage."
+  },
+  {
+    "round": 11,
+    "type": "Regular",
+    "target_hp": 8129,
+    "actual_hp": 7722,
+    "ids": [
+      96,
+      191,
+      243
+    ],
+    "names": [
+      "Mech Gunner",
+      "YAT-99",
+      "Maze Larva"
+    ],
+    "ap": 4260,
+    "event": "No items",
+    "rule": "Win without items."
+  },
+  {
+    "round": 12,
+    "type": "Regular",
+    "target_hp": 10743,
+    "actual_hp": 10680,
+    "ids": [
+      200,
+      215,
+      200
+    ],
+    "names": [
+      "Fallen Monk",
+      "Thorn",
+      "Fallen Monk"
+    ],
+    "ap": 3230,
+    "event": "Treasure hunt",
+    "rule": "Steal before defeating enemies."
+  },
+  {
+    "round": 13,
+    "type": "Regular",
+    "target_hp": 14199,
+    "actual_hp": 14600,
+    "ids": [
+      97,
+      40,
+      52
+    ],
+    "names": [
+      "Mech Hunter",
+      "Grat",
+      "Achelous"
+    ],
+    "ap": 2530,
+    "event": "Aeon trial",
+    "rule": "Win using an aeon if available."
+  },
+  {
+    "round": 14,
+    "type": "Regular",
+    "target_hp": 18765,
+    "actual_hp": 20050,
+    "ids": [
+      216,
+      87,
+      216
+    ],
+    "names": [
+      "Exoray",
+      "Chimera",
+      "Exoray"
+    ],
+    "ap": 6020,
+    "event": "No items",
+    "rule": "Win without items."
+  },
+  {
+    "round": 15,
+    "type": "Boss",
+    "target_hp": 24801,
+    "actual_hp": 32767,
+    "ids": [
+      109
+    ],
+    "names": [
+      "Geosgaeno"
+    ],
+    "ap": 4200,
+    "event": "Jackpot",
+    "rule": "Award 3 manual run tokens on a win."
+  },
+  {
+    "round": 16,
+    "type": "Regular",
+    "target_hp": 32777,
+    "actual_hp": 29498,
+    "ids": [
+      57,
+      50,
+      50
+    ],
+    "names": [
+      "Grendel",
+      "Ghost",
+      "Ghost"
+    ],
+    "ap": 5500,
+    "event": "Aeon trial",
+    "rule": "Win using an aeon if available."
+  },
+  {
+    "round": 17,
+    "type": "Regular",
+    "target_hp": 43319,
+    "actual_hp": 51000,
+    "ids": [
+      67,
+      67,
+      67
+    ],
+    "names": [
+      "Bashura",
+      "Bashura",
+      "Bashura"
+    ],
+    "ap": 5580,
+    "event": "No items",
+    "rule": "Win without items."
+  },
+  {
+    "round": 18,
+    "type": "Regular",
+    "target_hp": 57251,
+    "actual_hp": 63222,
+    "ids": [
+      220,
+      45,
+      85
+    ],
+    "names": [
+      "Wraith",
+      "Zu",
+      "Behemoth"
+    ],
+    "ap": 10840,
+    "event": "Overdrive festival",
+    "rule": "Use at least one Overdrive."
+  },
+  {
+    "round": 19,
+    "type": "Regular",
+    "target_hp": 75665,
+    "actual_hp": 89222,
+    "ids": [
+      190,
+      220,
+      182
+    ],
+    "names": [
+      "Mandragora",
+      "Wraith",
+      "Gemini"
+    ],
+    "ap": 17130,
+    "event": "Physical only",
+    "rule": "Only physical attacks deal damage."
+  },
+  {
+    "round": 20,
+    "type": "Boss",
+    "target_hp": 100000,
+    "actual_hp": 98000,
+    "ids": [
+      316
+    ],
+    "names": [
+      "Sleep Sprout"
+    ],
+    "ap": 10000,
+    "event": "Magic only",
+    "rule": "Only spells deal damage."
+  }
+]

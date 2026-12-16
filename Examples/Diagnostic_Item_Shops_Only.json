@@ -1,0 +1,16 @@
+{
+  "format": "ffx-international-studio/1",
+  "table_sha": "96e1e4aa504583a4bd9596a199c1f476f5e7b036cf17e3a608d61156557d31a1",
+  "name": "Diagnostic_Item_Shops_Only",
+  "notes": "V2.1 startup diagnostic. Use the unmodified ISO and a fresh emulator boot. No monster or other economy changes.",
+  "extended_randomizer": {
+    "version": 1,
+    "seed": 42,
+    "ids": [],
+    "modules": {
+      "shops": "Mixed \u2022 all tiers"
+    },
+    "expanded": false
+  },
+  "edits": {}
+}

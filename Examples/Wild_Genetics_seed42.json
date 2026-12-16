@@ -1,0 +1,3436 @@
+{
+  "format": "ffx-international-studio/1",
+  "table_sha": "96e1e4aa504583a4bd9596a199c1f476f5e7b036cf17e3a608d61156557d31a1",
+  "name": "Wild Genetics",
+  "notes": "Seeded random health, damage, defenses and rewards.",
+  "edits": {
+    "1": {
+      "hp": {
+        "old": 240,
+        "new": 811
+      },
+      "strength": {
+        "old": 19,
+        "new": 14
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 193
+      },
+      "ap": {
+        "old": 20,
+        "new": 74
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 183
+      },
+      "gil": {
+        "old": 42,
+        "new": 53
+      }
+    },
+    "2": {
+      "hp": {
+        "old": 400,
+        "new": 959
+      },
+      "strength": {
+        "old": 22,
+        "new": 16
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 65
+      },
+      "ap": {
+        "old": 48,
+        "new": 86
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 346
+      },
+      "gil": {
+        "old": 97,
+        "new": 256
+      }
+    },
+    "3": {
+      "hp": {
+        "old": 580,
+        "new": 865
+      },
+      "strength": {
+        "old": 25,
+        "new": 34
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 205
+      },
+      "ap": {
+        "old": 240,
+        "new": 910
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1133
+      },
+      "gil": {
+        "old": 165,
+        "new": 242
+      }
+    },
+    "4": {
+      "hp": {
+        "old": 710,
+        "new": 3413
+      },
+      "strength": {
+        "old": 29,
+        "new": 31
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 213
+      },
+      "ap": {
+        "old": 300,
+        "new": 1024
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 2537
+      },
+      "gil": {
+        "old": 172,
+        "new": 549
+      }
+    },
+    "5": {
+      "hp": {
+        "old": 1950,
+        "new": 5680
+      },
+      "strength": {
+        "old": 35,
+        "new": 62
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 255
+      },
+      "ap": {
+        "old": 480,
+        "new": 1668
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 4269
+      },
+      "gil": {
+        "old": 368,
+        "new": 1005
+      }
+    },
+    "6": {
+      "hp": {
+        "old": 148,
+        "new": 543
+      },
+      "magic": {
+        "old": 23,
+        "new": 22
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 74
+      },
+      "ap": {
+        "old": 32,
+        "new": 62
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 90
+      },
+      "gil": {
+        "old": 62,
+        "new": 114
+      }
+    },
+    "7": {
+      "hp": {
+        "old": 200,
+        "new": 672
+      },
+      "magic": {
+        "old": 16,
+        "new": 18
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 108
+      },
+      "ap": {
+        "old": 92,
+        "new": 437
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 661
+      },
+      "gil": {
+        "old": 144,
+        "new": 407
+      }
+    },
+    "8": {
+      "hp": {
+        "old": 880,
+        "new": 1118
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 25,
+        "new": 22
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 255
+      },
+      "ap": {
+        "old": 770,
+        "new": 2741
+      },
+      "overkill_ap": {
+        "old": 1540,
+        "new": 4971
+      },
+      "gil": {
+        "old": 610,
+        "new": 1863
+      }
+    },
+    "9": {
+      "hp": {
+        "old": 125,
+        "new": 537
+      },
+      "strength": {
+        "old": 13,
+        "new": 20
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 117
+      },
+      "ap": {
+        "old": 2,
+        "new": 4
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 7
+      },
+      "gil": {
+        "old": 16,
+        "new": 61
+      }
+    },
+    "10": {
+      "hp": {
+        "old": 160,
+        "new": 711
+      },
+      "strength": {
+        "old": 16,
+        "new": 17
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 225
+      },
+      "ap": {
+        "old": 20,
+        "new": 57
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 82
+      },
+      "gil": {
+        "old": 33,
+        "new": 57
+      }
+    },
+    "11": {
+      "hp": {
+        "old": 240,
+        "new": 726
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 132
+      },
+      "ap": {
+        "old": 48,
+        "new": 90
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 479
+      },
+      "gil": {
+        "old": 88,
+        "new": 223
+      }
+    },
+    "12": {
+      "hp": {
+        "old": 400,
+        "new": 364
+      },
+      "strength": {
+        "old": 20,
+        "new": 15
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 203
+      },
+      "ap": {
+        "old": 300,
+        "new": 807
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 752
+      },
+      "gil": {
+        "old": 192,
+        "new": 412
+      }
+    },
+    "13": {
+      "hp": {
+        "old": 450,
+        "new": 2242
+      },
+      "strength": {
+        "old": 23,
+        "new": 29
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 62
+      },
+      "ap": {
+        "old": 310,
+        "new": 1204
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 2311
+      },
+      "gil": {
+        "old": 225,
+        "new": 587
+      }
+    },
+    "14": {
+      "hp": {
+        "old": 1000,
+        "new": 1701
+      },
+      "strength": {
+        "old": 28,
+        "new": 39
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 213
+      },
+      "ap": {
+        "old": 480,
+        "new": 2311
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 4323
+      },
+      "gil": {
+        "old": 420,
+        "new": 752
+      }
+    },
+    "15": {
+      "hp": {
+        "old": 1800,
+        "new": 4955
+      },
+      "strength": {
+        "old": 32,
+        "new": 29
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 171
+      },
+      "ap": {
+        "old": 820,
+        "new": 2916
+      },
+      "overkill_ap": {
+        "old": 1640,
+        "new": 5635
+      },
+      "gil": {
+        "old": 880,
+        "new": 1283
+      }
+    },
+    "16": {
+      "hp": {
+        "old": 315,
+        "new": 1238
+      },
+      "strength": {
+        "old": 3,
+        "new": 4
+      },
+      "magic": {
+        "old": 15,
+        "new": 23
+      },
+      "defense": {
+        "old": 120,
+        "new": 155
+      },
+      "ap": {
+        "old": 2,
+        "new": 5
+      },
+      "gil": {
+        "old": 18,
+        "new": 68
+      }
+    },
+    "17": {
+      "hp": {
+        "old": 450,
+        "new": 2004
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 17,
+        "new": 18
+      },
+      "defense": {
+        "old": 120,
+        "new": 70
+      },
+      "ap": {
+        "old": 24,
+        "new": 115
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 64
+      },
+      "gil": {
+        "old": 50,
+        "new": 123
+      }
+    },
+    "18": {
+      "hp": {
+        "old": 600,
+        "new": 487
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 19,
+        "new": 29
+      },
+      "defense": {
+        "old": 120,
+        "new": 83
+      },
+      "ap": {
+        "old": 48,
+        "new": 154
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 198
+      },
+      "gil": {
+        "old": 93,
+        "new": 336
+      }
+    },
+    "19": {
+      "hp": {
+        "old": 1350,
+        "new": 3246
+      },
+      "magic": {
+        "old": 21,
+        "new": 27
+      },
+      "defense": {
+        "old": 120,
+        "new": 191
+      },
+      "ap": {
+        "old": 300,
+        "new": 674
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 2988
+      },
+      "gil": {
+        "old": 188,
+        "new": 555
+      }
+    },
+    "20": {
+      "hp": {
+        "old": 1500,
+        "new": 3707
+      },
+      "magic": {
+        "old": 20,
+        "new": 17
+      },
+      "defense": {
+        "old": 180,
+        "new": 151
+      },
+      "ap": {
+        "old": 480,
+        "new": 1610
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 1844
+      },
+      "gil": {
+        "old": 448,
+        "new": 744
+      }
+    },
+    "21": {
+      "hp": {
+        "old": 12800,
+        "new": 10489
+      },
+      "magic": {
+        "old": 30,
+        "new": 29
+      },
+      "defense": {
+        "old": 220,
+        "new": 255
+      },
+      "magic_defense": {
+        "old": 200,
+        "new": 255
+      },
+      "ap": {
+        "old": 3750,
+        "new": 4813
+      },
+      "overkill_ap": {
+        "old": 7500,
+        "new": 14640
+      },
+      "gil": {
+        "old": 1080,
+        "new": 3247
+      }
+    },
+    "22": {
+      "hp": {
+        "old": 140,
+        "new": 205
+      },
+      "strength": {
+        "old": 14,
+        "new": 12
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 145
+      },
+      "ap": {
+        "old": 9,
+        "new": 37
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 76
+      },
+      "gil": {
+        "old": 27,
+        "new": 42
+      }
+    },
+    "23": {
+      "hp": {
+        "old": 180,
+        "new": 169
+      },
+      "strength": {
+        "old": 15,
+        "new": 18
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 191
+      },
+      "ap": {
+        "old": 24,
+        "new": 89
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 237
+      },
+      "gil": {
+        "old": 46,
+        "new": 60
+      }
+    },
+    "24": {
+      "hp": {
+        "old": 200,
+        "new": 462
+      },
+      "strength": {
+        "old": 18,
+        "new": 19
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 94
+      },
+      "ap": {
+        "old": 32,
+        "new": 89
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 172
+      },
+      "gil": {
+        "old": 48,
+        "new": 88
+      }
+    },
+    "25": {
+      "hp": {
+        "old": 265,
+        "new": 430
+      },
+      "strength": {
+        "old": 20,
+        "new": 34
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 159
+      },
+      "ap": {
+        "old": 92,
+        "new": 111
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 919
+      },
+      "gil": {
+        "old": 108,
+        "new": 379
+      }
+    },
+    "26": {
+      "hp": {
+        "old": 370,
+        "new": 1798
+      },
+      "strength": {
+        "old": 23,
+        "new": 40
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 147
+      },
+      "ap": {
+        "old": 240,
+        "new": 445
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1250
+      },
+      "gil": {
+        "old": 138,
+        "new": 162
+      }
+    },
+    "27": {
+      "hp": {
+        "old": 900,
+        "new": 1985
+      },
+      "strength": {
+        "old": 26,
+        "new": 46
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 213
+      },
+      "ap": {
+        "old": 810,
+        "new": 2181
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 7823
+      },
+      "gil": {
+        "old": 480,
+        "new": 1913
+      }
+    },
+    "28": {
+      "hp": {
+        "old": 95,
+        "new": 285
+      },
+      "strength": {
+        "old": 9,
+        "new": 13
+      },
+      "ap": {
+        "old": 2,
+        "new": 7
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 13
+      },
+      "gil": {
+        "old": 12,
+        "new": 39
+      }
+    },
+    "29": {
+      "hp": {
+        "old": 200,
+        "new": 151
+      },
+      "strength": {
+        "old": 13,
+        "new": 17
+      },
+      "ap": {
+        "old": 48,
+        "new": 232
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 127
+      },
+      "gil": {
+        "old": 73,
+        "new": 114
+      }
+    },
+    "30": {
+      "hp": {
+        "old": 430,
+        "new": 1366
+      },
+      "strength": {
+        "old": 16,
+        "new": 23
+      },
+      "ap": {
+        "old": 310,
+        "new": 615
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 2094
+      },
+      "gil": {
+        "old": 240,
+        "new": 686
+      }
+    },
+    "31": {
+      "hp": {
+        "old": 110,
+        "new": 263
+      },
+      "strength": {
+        "old": 8,
+        "new": 11
+      },
+      "ap": {
+        "old": 9,
+        "new": 35
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 35
+      },
+      "gil": {
+        "old": 23,
+        "new": 50
+      }
+    },
+    "32": {
+      "hp": {
+        "old": 200,
+        "new": 705
+      },
+      "ap": {
+        "old": 40,
+        "new": 113
+      },
+      "overkill_ap": {
+        "old": 80,
+        "new": 400
+      },
+      "gil": {
+        "old": 62,
+        "new": 247
+      }
+    },
+    "33": {
+      "hp": {
+        "old": 360,
+        "new": 299
+      },
+      "strength": {
+        "old": 17,
+        "new": 16
+      },
+      "ap": {
+        "old": 240,
+        "new": 1084
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1189
+      },
+      "gil": {
+        "old": 142,
+        "new": 209
+      }
+    },
+    "34": {
+      "hp": {
+        "old": 700,
+        "new": 2976
+      },
+      "strength": {
+        "old": 22,
+        "new": 32
+      },
+      "ap": {
+        "old": 480,
+        "new": 495
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 4098
+      },
+      "gil": {
+        "old": 320,
+        "new": 607
+      }
+    },
+    "35": {
+      "hp": {
+        "old": 140,
+        "new": 488
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 18,
+        "new": 15
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 79
+      },
+      "ap": {
+        "old": 21,
+        "new": 67
+      },
+      "overkill_ap": {
+        "old": 42,
+        "new": 88
+      },
+      "gil": {
+        "old": 44,
+        "new": 124
+      }
+    },
+    "36": {
+      "hp": {
+        "old": 230,
+        "new": 858
+      },
+      "magic": {
+        "old": 22,
+        "new": 31
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 148
+      },
+      "ap": {
+        "old": 92,
+        "new": 425
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 807
+      },
+      "gil": {
+        "old": 132,
+        "new": 169
+      }
+    },
+    "37": {
+      "hp": {
+        "old": 310,
+        "new": 746
+      },
+      "magic": {
+        "old": 26,
+        "new": 18
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 175
+      },
+      "ap": {
+        "old": 300,
+        "new": 614
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 2379
+      },
+      "gil": {
+        "old": 205,
+        "new": 544
+      }
+    },
+    "38": {
+      "hp": {
+        "old": 2800,
+        "new": 6789
+      },
+      "magic": {
+        "old": 38,
+        "new": 30
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 255
+      },
+      "ap": {
+        "old": 2200,
+        "new": 7001
+      },
+      "overkill_ap": {
+        "old": 4400,
+        "new": 19089
+      },
+      "gil": {
+        "old": 650,
+        "new": 1786
+      }
+    },
+    "39": {
+      "hp": {
+        "old": 780,
+        "new": 910
+      },
+      "strength": {
+        "old": 18,
+        "new": 15
+      },
+      "ap": {
+        "old": 20,
+        "new": 89
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 184
+      },
+      "gil": {
+        "old": 48,
+        "new": 78
+      }
+    },
+    "40": {
+      "hp": {
+        "old": 4000,
+        "new": 6492
+      },
+      "strength": {
+        "old": 28,
+        "new": 23
+      },
+      "defense": {
+        "old": 50,
+        "new": 91
+      },
+      "magic_defense": {
+        "old": 50,
+        "new": 55
+      },
+      "ap": {
+        "old": 980,
+        "new": 3413
+      },
+      "overkill_ap": {
+        "old": 1960,
+        "new": 3172
+      },
+      "gil": {
+        "old": 520,
+        "new": 1971
+      }
+    },
+    "45": {
+      "hp": {
+        "old": 18000,
+        "new": 79033
+      },
+      "strength": {
+        "old": 37,
+        "new": 66
+      },
+      "magic": {
+        "old": 35,
+        "new": 56
+      },
+      "defense": {
+        "old": 20,
+        "new": 36
+      },
+      "magic_defense": {
+        "old": 20,
+        "new": 11
+      },
+      "ap": {
+        "old": 1200,
+        "new": 4736
+      },
+      "overkill_ap": {
+        "old": 1800,
+        "new": 4192
+      },
+      "gil": {
+        "old": 1200,
+        "new": 4551
+      }
+    },
+    "46": {
+      "hp": {
+        "old": 45000,
+        "new": 184953
+      },
+      "strength": {
+        "old": 30,
+        "new": 50
+      },
+      "magic": {
+        "old": 28,
+        "new": 45
+      },
+      "magic_defense": {
+        "old": 5,
+        "new": 8
+      },
+      "ap": {
+        "old": 2000,
+        "new": 2865
+      },
+      "overkill_ap": {
+        "old": 3000,
+        "new": 13466
+      },
+      "gil": {
+        "old": 1000,
+        "new": 3576
+      }
+    },
+    "47": {
+      "hp": {
+        "old": 80000,
+        "new": 120076
+      },
+      "strength": {
+        "old": 55,
+        "new": 88
+      },
+      "magic": {
+        "old": 50,
+        "new": 60
+      },
+      "magic_defense": {
+        "old": 10,
+        "new": 17
+      },
+      "ap": {
+        "old": 22000,
+        "new": 42028
+      },
+      "overkill_ap": {
+        "old": 33000,
+        "new": 36124
+      },
+      "gil": {
+        "old": 2200,
+        "new": 3475
+      }
+    },
+    "48": {
+      "hp": {
+        "old": 12000,
+        "new": 23726
+      },
+      "strength": {
+        "old": 40,
+        "new": 66
+      },
+      "magic": {
+        "old": 5,
+        "new": 9
+      },
+      "ap": {
+        "old": 2700,
+        "new": 7017
+      },
+      "overkill_ap": {
+        "old": 4050,
+        "new": 19945
+      },
+      "gil": {
+        "old": 1300,
+        "new": 3391
+      }
+    },
+    "49": {
+      "hp": {
+        "old": 42300,
+        "new": 199934
+      },
+      "strength": {
+        "old": 45,
+        "new": 37
+      },
+      "magic": {
+        "old": 5,
+        "new": 9
+      },
+      "defense": {
+        "old": 70,
+        "new": 54
+      },
+      "magic_defense": {
+        "old": 70,
+        "new": 136
+      },
+      "ap": {
+        "old": 6000,
+        "new": 12371
+      },
+      "overkill_ap": {
+        "old": 9000,
+        "new": 12902
+      },
+      "gil": {
+        "old": 2400,
+        "new": 5529
+      }
+    },
+    "50": {
+      "hp": {
+        "old": 9999,
+        "new": 37781
+      },
+      "magic": {
+        "old": 33,
+        "new": 45
+      },
+      "defense": {
+        "old": 120,
+        "new": 152
+      },
+      "ap": {
+        "old": 1450,
+        "new": 4794
+      },
+      "overkill_ap": {
+        "old": 2175,
+        "new": 4391
+      },
+      "gil": {
+        "old": 810,
+        "new": 2532
+      }
+    },
+    "51": {
+      "hp": {
+        "old": 1680,
+        "new": 853
+      },
+      "strength": {
+        "old": 26,
+        "new": 45
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "magic_defense": {
+        "old": 20,
+        "new": 32
+      },
+      "ap": {
+        "old": 650,
+        "new": 2394
+      },
+      "overkill_ap": {
+        "old": 975,
+        "new": 2395
+      },
+      "gil": {
+        "old": 410,
+        "new": 496
+      }
+    },
+    "52": {
+      "hp": {
+        "old": 5100,
+        "new": 17794
+      },
+      "strength": {
+        "old": 33,
+        "new": 35
+      },
+      "magic": {
+        "old": 52,
+        "new": 54
+      },
+      "defense": {
+        "old": 10,
+        "new": 18
+      },
+      "magic_defense": {
+        "old": 20,
+        "new": 32
+      },
+      "ap": {
+        "old": 730,
+        "new": 1607
+      },
+      "overkill_ap": {
+        "old": 1095,
+        "new": 2450
+      },
+      "gil": {
+        "old": 420,
+        "new": 935
+      }
+    },
+    "53": {
+      "hp": {
+        "old": 3000,
+        "new": 6932
+      },
+      "strength": {
+        "old": 30,
+        "new": 31
+      },
+      "magic": {
+        "old": 25,
+        "new": 21
+      },
+      "defense": {
+        "old": 30,
+        "new": 34
+      },
+      "ap": {
+        "old": 830,
+        "new": 3079
+      },
+      "overkill_ap": {
+        "old": 1245,
+        "new": 5741
+      },
+      "gil": {
+        "old": 535,
+        "new": 1523
+      }
+    },
+    "54": {
+      "hp": {
+        "old": 10000,
+        "new": 18543
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "magic": {
+        "old": 33,
+        "new": 23
+      },
+      "defense": {
+        "old": 50,
+        "new": 47
+      },
+      "ap": {
+        "old": 600,
+        "new": 1992
+      },
+      "overkill_ap": {
+        "old": 900,
+        "new": 3257
+      },
+      "gil": {
+        "old": 330,
+        "new": 790
+      }
+    },
+    "55": {
+      "hp": {
+        "old": 1875,
+        "new": 4668
+      },
+      "strength": {
+        "old": 22,
+        "new": 21
+      },
+      "magic": {
+        "old": 3,
+        "new": 4
+      },
+      "ap": {
+        "old": 42,
+        "new": 71
+      },
+      "overkill_ap": {
+        "old": 63,
+        "new": 84
+      },
+      "gil": {
+        "old": 105,
+        "new": 267
+      }
+    },
+    "56": {
+      "hp": {
+        "old": 8700,
+        "new": 29130
+      },
+      "strength": {
+        "old": 36,
+        "new": 38
+      },
+      "magic": {
+        "old": 21,
+        "new": 34
+      },
+      "ap": {
+        "old": 1320,
+        "new": 2506
+      },
+      "overkill_ap": {
+        "old": 1980,
+        "new": 3557
+      },
+      "gil": {
+        "old": 720,
+        "new": 773
+      }
+    },
+    "57": {
+      "hp": {
+        "old": 9500,
+        "new": 15217
+      },
+      "strength": {
+        "old": 41,
+        "new": 50
+      },
+      "magic": {
+        "old": 23,
+        "new": 38
+      },
+      "defense": {
+        "old": 50,
+        "new": 30
+      },
+      "ap": {
+        "old": 2600,
+        "new": 9150
+      },
+      "overkill_ap": {
+        "old": 3900,
+        "new": 6933
+      },
+      "gil": {
+        "old": 730,
+        "new": 2255
+      }
+    },
+    "59": {
+      "hp": {
+        "old": 255,
+        "new": 695
+      },
+      "strength": {
+        "old": 20,
+        "new": 19
+      },
+      "magic": {
+        "old": 21,
+        "new": 30
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 195
+      },
+      "ap": {
+        "old": 24,
+        "new": 98
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 68
+      },
+      "gil": {
+        "old": 60,
+        "new": 137
+      }
+    },
+    "60": {
+      "hp": {
+        "old": 275,
+        "new": 355
+      },
+      "strength": {
+        "old": 23,
+        "new": 40
+      },
+      "magic": {
+        "old": 20,
+        "new": 25
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 105
+      },
+      "ap": {
+        "old": 32,
+        "new": 141
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 181
+      },
+      "gil": {
+        "old": 72,
+        "new": 245
+      }
+    },
+    "61": {
+      "hp": {
+        "old": 445,
+        "new": 1559
+      },
+      "strength": {
+        "old": 32,
+        "new": 57
+      },
+      "magic": {
+        "old": 35,
+        "new": 47
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 220
+      },
+      "ap": {
+        "old": 92,
+        "new": 317
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 713
+      },
+      "gil": {
+        "old": 112,
+        "new": 282
+      }
+    },
+    "62": {
+      "hp": {
+        "old": 680,
+        "new": 2882
+      },
+      "strength": {
+        "old": 36,
+        "new": 47
+      },
+      "magic": {
+        "old": 42,
+        "new": 71
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 145
+      },
+      "ap": {
+        "old": 310,
+        "new": 631
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 1233
+      },
+      "gil": {
+        "old": 270,
+        "new": 787
+      }
+    },
+    "63": {
+      "hp": {
+        "old": 2000,
+        "new": 7892
+      },
+      "strength": {
+        "old": 43,
+        "new": 55
+      },
+      "magic": {
+        "old": 50,
+        "new": 69
+      },
+      "magic_defense": {
+        "old": 180,
+        "new": 111
+      },
+      "ap": {
+        "old": 810,
+        "new": 1736
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 3381
+      },
+      "gil": {
+        "old": 602,
+        "new": 1179
+      }
+    },
+    "64": {
+      "hp": {
+        "old": 27000,
+        "new": 79128
+      },
+      "strength": {
+        "old": 32,
+        "new": 27
+      },
+      "magic": {
+        "old": 32,
+        "new": 31
+      },
+      "ap": {
+        "old": 2200,
+        "new": 2765
+      },
+      "overkill_ap": {
+        "old": 3300,
+        "new": 8680
+      },
+      "gil": {
+        "old": 1500,
+        "new": 3942
+      }
+    },
+    "65": {
+      "hp": {
+        "old": 64000,
+        "new": 151743
+      },
+      "strength": {
+        "old": 36,
+        "new": 33
+      },
+      "magic": {
+        "old": 42,
+        "new": 49
+      },
+      "ap": {
+        "old": 21000,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 31500,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1900,
+        "new": 6264
+      }
+    },
+    "66": {
+      "hp": {
+        "old": 9400,
+        "new": 20790
+      },
+      "strength": {
+        "old": 28,
+        "new": 20
+      },
+      "ap": {
+        "old": 1080,
+        "new": 5199
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 4335
+      },
+      "gil": {
+        "old": 980,
+        "new": 3178
+      }
+    },
+    "67": {
+      "hp": {
+        "old": 17000,
+        "new": 50279
+      },
+      "strength": {
+        "old": 34,
+        "new": 46
+      },
+      "defense": {
+        "old": 45,
+        "new": 37
+      },
+      "ap": {
+        "old": 1860,
+        "new": 2076
+      },
+      "overkill_ap": {
+        "old": 2790,
+        "new": 6541
+      },
+      "gil": {
+        "old": 730,
+        "new": 2217
+      }
+    },
+    "77": {
+      "hp": {
+        "old": 300,
+        "new": 696
+      },
+      "magic": {
+        "old": 18,
+        "new": 22
+      },
+      "defense": {
+        "old": 120,
+        "new": 83
+      },
+      "ap": {
+        "old": 9,
+        "new": 10
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 46
+      },
+      "gil": {
+        "old": 33,
+        "new": 89
+      }
+    },
+    "78": {
+      "hp": {
+        "old": 390,
+        "new": 243
+      },
+      "magic": {
+        "old": 22,
+        "new": 19
+      },
+      "defense": {
+        "old": 120,
+        "new": 143
+      },
+      "ap": {
+        "old": 20,
+        "new": 50
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 74
+      },
+      "gil": {
+        "old": 48,
+        "new": 95
+      }
+    },
+    "79": {
+      "hp": {
+        "old": 450,
+        "new": 1766
+      },
+      "magic": {
+        "old": 23,
+        "new": 35
+      },
+      "defense": {
+        "old": 120,
+        "new": 210
+      },
+      "ap": {
+        "old": 32,
+        "new": 42
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 69
+      },
+      "gil": {
+        "old": 55,
+        "new": 144
+      }
+    },
+    "80": {
+      "hp": {
+        "old": 1200,
+        "new": 6000
+      },
+      "magic": {
+        "old": 32,
+        "new": 45
+      },
+      "defense": {
+        "old": 120,
+        "new": 201
+      },
+      "ap": {
+        "old": 92,
+        "new": 370
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 883
+      },
+      "gil": {
+        "old": 107,
+        "new": 171
+      }
+    },
+    "81": {
+      "hp": {
+        "old": 1500,
+        "new": 888
+      },
+      "magic": {
+        "old": 27,
+        "new": 23
+      },
+      "defense": {
+        "old": 120,
+        "new": 181
+      },
+      "ap": {
+        "old": 240,
+        "new": 449
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1823
+      },
+      "gil": {
+        "old": 180,
+        "new": 594
+      }
+    },
+    "82": {
+      "hp": {
+        "old": 1800,
+        "new": 2259
+      },
+      "magic": {
+        "old": 30,
+        "new": 46
+      },
+      "defense": {
+        "old": 190,
+        "new": 128
+      },
+      "ap": {
+        "old": 810,
+        "new": 3936
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 2320
+      },
+      "gil": {
+        "old": 520,
+        "new": 560
+      }
+    },
+    "83": {
+      "hp": {
+        "old": 7600,
+        "new": 14469
+      },
+      "magic": {
+        "old": 33,
+        "new": 58
+      },
+      "defense": {
+        "old": 250,
+        "new": 255
+      },
+      "magic_defense": {
+        "old": 30,
+        "new": 47
+      },
+      "ap": {
+        "old": 3150,
+        "new": 4108
+      },
+      "overkill_ap": {
+        "old": 6300,
+        "new": 23703
+      },
+      "gil": {
+        "old": 1040,
+        "new": 2997
+      }
+    },
+    "84": {
+      "hp": {
+        "old": 8700,
+        "new": 8339
+      },
+      "strength": {
+        "old": 28,
+        "new": 43
+      },
+      "defense": {
+        "old": 20,
+        "new": 28
+      },
+      "magic_defense": {
+        "old": 20,
+        "new": 14
+      },
+      "ap": {
+        "old": 970,
+        "new": 4787
+      },
+      "overkill_ap": {
+        "old": 1455,
+        "new": 6010
+      },
+      "gil": {
+        "old": 950,
+        "new": 1940
+      }
+    },
+    "85": {
+      "hp": {
+        "old": 23000,
+        "new": 55837
+      },
+      "strength": {
+        "old": 43,
+        "new": 48
+      },
+      "magic": {
+        "old": 37,
+        "new": 46
+      },
+      "ap": {
+        "old": 6540,
+        "new": 28052
+      },
+      "overkill_ap": {
+        "old": 9810,
+        "new": 13951
+      },
+      "gil": {
+        "old": 1350,
+        "new": 5241
+      }
+    },
+    "86": {
+      "hp": {
+        "old": 67500,
+        "new": 226809
+      },
+      "strength": {
+        "old": 46,
+        "new": 74
+      },
+      "magic": {
+        "old": 44,
+        "new": 65
+      },
+      "defense": {
+        "old": 25,
+        "new": 29
+      },
+      "magic_defense": {
+        "old": 25,
+        "new": 40
+      },
+      "ap": {
+        "old": 16800,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 25200,
+        "new": 52424
+      },
+      "gil": {
+        "old": 1850,
+        "new": 6336
+      }
+    },
+    "87": {
+      "hp": {
+        "old": 5250,
+        "new": 15339
+      },
+      "strength": {
+        "old": 25,
+        "new": 31
+      },
+      "magic": {
+        "old": 22,
+        "new": 26
+      },
+      "ap": {
+        "old": 1220,
+        "new": 5376
+      },
+      "overkill_ap": {
+        "old": 1830,
+        "new": 7911
+      },
+      "gil": {
+        "old": 970,
+        "new": 1222
+      }
+    },
+    "88": {
+      "hp": {
+        "old": 9800,
+        "new": 43780
+      },
+      "strength": {
+        "old": 34,
+        "new": 33
+      },
+      "magic": {
+        "old": 32,
+        "new": 39
+      },
+      "defense": {
+        "old": 10,
+        "new": 14
+      },
+      "magic_defense": {
+        "old": 10,
+        "new": 11
+      },
+      "ap": {
+        "old": 1200,
+        "new": 1338
+      },
+      "overkill_ap": {
+        "old": 1800,
+        "new": 7927
+      },
+      "gil": {
+        "old": 1000,
+        "new": 1546
+      }
+    },
+    "89": {
+      "hp": {
+        "old": 6000,
+        "new": 8727
+      },
+      "strength": {
+        "old": 38,
+        "new": 60
+      },
+      "magic": {
+        "old": 26,
+        "new": 28
+      },
+      "magic_defense": {
+        "old": 40,
+        "new": 62
+      },
+      "ap": {
+        "old": 1300,
+        "new": 2737
+      },
+      "overkill_ap": {
+        "old": 1950,
+        "new": 2029
+      },
+      "gil": {
+        "old": 1100,
+        "new": 4229
+      }
+    },
+    "90": {
+      "hp": {
+        "old": 13000,
+        "new": 11508
+      },
+      "strength": {
+        "old": 42,
+        "new": 63
+      },
+      "magic": {
+        "old": 38,
+        "new": 47
+      },
+      "defense": {
+        "old": 50,
+        "new": 82
+      },
+      "magic_defense": {
+        "old": 50,
+        "new": 77
+      },
+      "ap": {
+        "old": 6500,
+        "new": 23293
+      },
+      "overkill_ap": {
+        "old": 9750,
+        "new": 28892
+      },
+      "gil": {
+        "old": 2030,
+        "new": 6859
+      }
+    },
+    "91": {
+      "hp": {
+        "old": 1280,
+        "new": 1176
+      },
+      "strength": {
+        "old": 25,
+        "new": 24
+      },
+      "ap": {
+        "old": 310,
+        "new": 897
+      },
+      "overkill_ap": {
+        "old": 465,
+        "new": 1453
+      },
+      "gil": {
+        "old": 600,
+        "new": 1366
+      }
+    },
+    "94": {
+      "hp": {
+        "old": 3700,
+        "new": 14270
+      },
+      "strength": {
+        "old": 31,
+        "new": 33
+      },
+      "magic": {
+        "old": 28,
+        "new": 41
+      },
+      "magic_defense": {
+        "old": 5,
+        "new": 4
+      },
+      "ap": {
+        "old": 830,
+        "new": 1231
+      },
+      "overkill_ap": {
+        "old": 1245,
+        "new": 2204
+      },
+      "gil": {
+        "old": 530,
+        "new": 720
+      }
+    },
+    "95": {
+      "hp": {
+        "old": 45000,
+        "new": 131012
+      },
+      "strength": {
+        "old": 33,
+        "new": 51
+      },
+      "magic": {
+        "old": 99,
+        "new": 89
+      },
+      "ap": {
+        "old": 11000,
+        "new": 42882
+      },
+      "overkill_ap": {
+        "old": 16500,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1470,
+        "new": 3784
+      }
+    },
+    "96": {
+      "hp": {
+        "old": 2800,
+        "new": 4966
+      },
+      "strength": {
+        "old": 31,
+        "new": 25
+      },
+      "defense": {
+        "old": 10,
+        "new": 8
+      },
+      "magic_defense": {
+        "old": 10,
+        "new": 8
+      },
+      "ap": {
+        "old": 540,
+        "new": 571
+      },
+      "overkill_ap": {
+        "old": 810,
+        "new": 2541
+      },
+      "gil": {
+        "old": 800,
+        "new": 1458
+      }
+    },
+    "97": {
+      "hp": {
+        "old": 5500,
+        "new": 26864
+      },
+      "strength": {
+        "old": 36,
+        "new": 47
+      },
+      "defense": {
+        "old": 10,
+        "new": 7
+      },
+      "magic_defense": {
+        "old": 10,
+        "new": 18
+      },
+      "ap": {
+        "old": 820,
+        "new": 2430
+      },
+      "overkill_ap": {
+        "old": 1230,
+        "new": 5524
+      },
+      "gil": {
+        "old": 673,
+        "new": 1832
+      }
+    },
+    "98": {
+      "hp": {
+        "old": 8700,
+        "new": 22727
+      },
+      "strength": {
+        "old": 40,
+        "new": 47
+      },
+      "defense": {
+        "old": 15,
+        "new": 9
+      },
+      "magic_defense": {
+        "old": 10,
+        "new": 19
+      },
+      "ap": {
+        "old": 950,
+        "new": 2765
+      },
+      "overkill_ap": {
+        "old": 1425,
+        "new": 6111
+      },
+      "gil": {
+        "old": 880,
+        "new": 1938
+      }
+    },
+    "181": {
+      "hp": {
+        "old": 3600,
+        "new": 3000
+      },
+      "strength": {
+        "old": 30,
+        "new": 42
+      },
+      "ap": {
+        "old": 800,
+        "new": 1772
+      },
+      "overkill_ap": {
+        "old": 1200,
+        "new": 5971
+      },
+      "gil": {
+        "old": 600,
+        "new": 813
+      }
+    },
+    "182": {
+      "hp": {
+        "old": 36000,
+        "new": 141840
+      },
+      "strength": {
+        "old": 33,
+        "new": 45
+      },
+      "defense": {
+        "old": 50,
+        "new": 42
+      },
+      "magic_defense": {
+        "old": 30,
+        "new": 39
+      },
+      "ap": {
+        "old": 7800,
+        "new": 21856
+      },
+      "overkill_ap": {
+        "old": 11700,
+        "new": 32419
+      },
+      "gil": {
+        "old": 1111,
+        "new": 3978
+      }
+    },
+    "184": {
+      "hp": {
+        "old": 36000,
+        "new": 178385
+      },
+      "strength": {
+        "old": 33,
+        "new": 34
+      },
+      "defense": {
+        "old": 50,
+        "new": 71
+      },
+      "magic_defense": {
+        "old": 30,
+        "new": 48
+      },
+      "ap": {
+        "old": 7800,
+        "new": 37365
+      },
+      "overkill_ap": {
+        "old": 11700,
+        "new": 21424
+      },
+      "gil": {
+        "old": 1111,
+        "new": 1814
+      }
+    },
+    "185": {
+      "hp": {
+        "old": 2025,
+        "new": 7031
+      },
+      "strength": {
+        "old": 14,
+        "new": 12
+      },
+      "magic": {
+        "old": 35,
+        "new": 31
+      },
+      "ap": {
+        "old": 140,
+        "new": 392
+      },
+      "overkill_ap": {
+        "old": 210,
+        "new": 709
+      },
+      "gil": {
+        "old": 125,
+        "new": 234
+      }
+    },
+    "186": {
+      "hp": {
+        "old": 5800,
+        "new": 8942
+      },
+      "strength": {
+        "old": 27,
+        "new": 40
+      },
+      "magic": {
+        "old": 48,
+        "new": 71
+      },
+      "ap": {
+        "old": 1380,
+        "new": 6480
+      },
+      "overkill_ap": {
+        "old": 2070,
+        "new": 8593
+      },
+      "gil": {
+        "old": 750,
+        "new": 2156
+      }
+    },
+    "187": {
+      "hp": {
+        "old": 54400,
+        "new": 189058
+      },
+      "strength": {
+        "old": 38,
+        "new": 66
+      },
+      "magic": {
+        "old": 31,
+        "new": 36
+      },
+      "defense": {
+        "old": 90,
+        "new": 119
+      },
+      "magic_defense": {
+        "old": 90,
+        "new": 132
+      },
+      "ap": {
+        "old": 12500,
+        "new": 57921
+      },
+      "overkill_ap": {
+        "old": 18750,
+        "new": 65535
+      },
+      "gil": {
+        "old": 2200,
+        "new": 2671
+      }
+    },
+    "188": {
+      "hp": {
+        "old": 56000,
+        "new": 69813
+      },
+      "magic": {
+        "old": 38,
+        "new": 58
+      },
+      "defense": {
+        "old": 70,
+        "new": 95
+      },
+      "magic_defense": {
+        "old": 40,
+        "new": 37
+      },
+      "ap": {
+        "old": 19500,
+        "new": 29200
+      },
+      "overkill_ap": {
+        "old": 29250,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1780,
+        "new": 5517
+      }
+    },
+    "189": {
+      "hp": {
+        "old": 7200,
+        "new": 34143
+      },
+      "strength": {
+        "old": 22,
+        "new": 28
+      },
+      "magic": {
+        "old": 14,
+        "new": 17
+      },
+      "ap": {
+        "old": 180,
+        "new": 491
+      },
+      "overkill_ap": {
+        "old": 270,
+        "new": 618
+      },
+      "gil": {
+        "old": 520,
+        "new": 911
+      }
+    },
+    "190": {
+      "hp": {
+        "old": 31000,
+        "new": 28240
+      },
+      "strength": {
+        "old": 34,
+        "new": 60
+      },
+      "magic": {
+        "old": 40,
+        "new": 65
+      },
+      "defense": {
+        "old": 12,
+        "new": 16
+      },
+      "magic_defense": {
+        "old": 15,
+        "new": 29
+      },
+      "ap": {
+        "old": 6230,
+        "new": 31139
+      },
+      "overkill_ap": {
+        "old": 9345,
+        "new": 34475
+      },
+      "gil": {
+        "old": 1200,
+        "new": 2170
+      }
+    },
+    "191": {
+      "hp": {
+        "old": 2700,
+        "new": 1839
+      },
+      "strength": {
+        "old": 40,
+        "new": 61
+      },
+      "magic": {
+        "old": 32,
+        "new": 39
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 225
+      },
+      "ap": {
+        "old": 1870,
+        "new": 3228
+      },
+      "overkill_ap": {
+        "old": 2805,
+        "new": 9372
+      },
+      "gil": {
+        "old": 1300,
+        "new": 3776
+      }
+    },
+    "192": {
+      "hp": {
+        "old": 3700,
+        "new": 10037
+      },
+      "strength": {
+        "old": 43,
+        "new": 34
+      },
+      "magic": {
+        "old": 38,
+        "new": 41
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 181
+      },
+      "ap": {
+        "old": 3200,
+        "new": 14179
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 11132
+      },
+      "gil": {
+        "old": 1080,
+        "new": 3328
+      }
+    },
+    "193": {
+      "hp": {
+        "old": 850,
+        "new": 1527
+      },
+      "strength": {
+        "old": 19,
+        "new": 33
+      },
+      "magic": {
+        "old": 20,
+        "new": 32
+      },
+      "ap": {
+        "old": 22,
+        "new": 50
+      },
+      "overkill_ap": {
+        "old": 44,
+        "new": 101
+      },
+      "gil": {
+        "old": 70,
+        "new": 274
+      }
+    },
+    "194": {
+      "hp": {
+        "old": 7500,
+        "new": 17391
+      },
+      "strength": {
+        "old": 26,
+        "new": 33
+      },
+      "magic": {
+        "old": 24,
+        "new": 43
+      },
+      "magic_defense": {
+        "old": 150,
+        "new": 197
+      },
+      "ap": {
+        "old": 1350,
+        "new": 3582
+      },
+      "overkill_ap": {
+        "old": 2700,
+        "new": 4726
+      },
+      "gil": {
+        "old": 540,
+        "new": 1126
+      }
+    },
+    "195": {
+      "hp": {
+        "old": 4200,
+        "new": 16397
+      },
+      "strength": {
+        "old": 30,
+        "new": 42
+      },
+      "magic_defense": {
+        "old": 60,
+        "new": 79
+      },
+      "ap": {
+        "old": 1870,
+        "new": 8809
+      },
+      "overkill_ap": {
+        "old": 2805,
+        "new": 7721
+      },
+      "gil": {
+        "old": 1300,
+        "new": 4023
+      }
+    },
+    "196": {
+      "hp": {
+        "old": 6200,
+        "new": 6488
+      },
+      "strength": {
+        "old": 34,
+        "new": 60
+      },
+      "magic_defense": {
+        "old": 60,
+        "new": 44
+      },
+      "ap": {
+        "old": 3200,
+        "new": 10251
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 15403
+      },
+      "gil": {
+        "old": 1080,
+        "new": 1382
+      }
+    },
+    "197": {
+      "hp": {
+        "old": 1400,
+        "new": 6951
+      },
+      "strength": {
+        "old": 20,
+        "new": 34
+      },
+      "magic": {
+        "old": 20,
+        "new": 24
+      },
+      "ap": {
+        "old": 420,
+        "new": 1257
+      },
+      "overkill_ap": {
+        "old": 840,
+        "new": 3248
+      },
+      "gil": {
+        "old": 460,
+        "new": 1162
+      }
+    },
+    "198": {
+      "hp": {
+        "old": 3300,
+        "new": 5710
+      },
+      "strength": {
+        "old": 28,
+        "new": 45
+      },
+      "magic": {
+        "old": 33,
+        "new": 59
+      },
+      "defense": {
+        "old": 40,
+        "new": 35
+      },
+      "magic_defense": {
+        "old": 40,
+        "new": 53
+      },
+      "ap": {
+        "old": 1200,
+        "new": 3041
+      },
+      "overkill_ap": {
+        "old": 2400,
+        "new": 11250
+      },
+      "gil": {
+        "old": 540,
+        "new": 1363
+      }
+    },
+    "199": {
+      "hp": {
+        "old": 1400,
+        "new": 6240
+      },
+      "strength": {
+        "old": 20,
+        "new": 33
+      },
+      "ap": {
+        "old": 420,
+        "new": 1990
+      },
+      "overkill_ap": {
+        "old": 840,
+        "new": 2546
+      },
+      "gil": {
+        "old": 460,
+        "new": 1592
+      }
+    },
+    "200": {
+      "hp": {
+        "old": 3300,
+        "new": 5850
+      },
+      "strength": {
+        "old": 28,
+        "new": 29
+      },
+      "magic": {
+        "old": 33,
+        "new": 44
+      },
+      "defense": {
+        "old": 40,
+        "new": 80
+      },
+      "magic_defense": {
+        "old": 40,
+        "new": 49
+      },
+      "ap": {
+        "old": 1200,
+        "new": 1913
+      },
+      "overkill_ap": {
+        "old": 2400,
+        "new": 7570
+      },
+      "gil": {
+        "old": 540,
+        "new": 1099
+      }
+    },
+    "207": {
+      "hp": {
+        "old": 500,
+        "new": 1492
+      },
+      "strength": {
+        "old": 19,
+        "new": 25
+      },
+      "magic_defense": {
+        "old": 255,
+        "new": 200
+      },
+      "ap": {
+        "old": 350,
+        "new": 1326
+      },
+      "overkill_ap": {
+        "old": 525,
+        "new": 1726
+      },
+      "gil": {
+        "old": 1500,
+        "new": 2551
+      }
+    },
+    "208": {
+      "hp": {
+        "old": 800,
+        "new": 3192
+      },
+      "strength": {
+        "old": 23,
+        "new": 17
+      },
+      "ap": {
+        "old": 8000,
+        "new": 20355
+      },
+      "overkill_ap": {
+        "old": 12000,
+        "new": 43857
+      },
+      "gil": {
+        "old": 1500,
+        "new": 5193
+      }
+    },
+    "209": {
+      "hp": {
+        "old": 1498,
+        "new": 7361
+      },
+      "strength": {
+        "old": 10,
+        "new": 12
+      },
+      "magic": {
+        "old": 19,
+        "new": 14
+      },
+      "defense": {
+        "old": 40,
+        "new": 50
+      },
+      "magic_defense": {
+        "old": 45,
+        "new": 62
+      },
+      "ap": {
+        "old": 262,
+        "new": 1173
+      },
+      "overkill_ap": {
+        "old": 393,
+        "new": 1767
+      },
+      "gil": {
+        "old": 330,
+        "new": 766
+      }
+    },
+    "210": {
+      "hp": {
+        "old": 95000,
+        "new": 272344
+      },
+      "strength": {
+        "old": 42,
+        "new": 51
+      },
+      "magic": {
+        "old": 38,
+        "new": 57
+      },
+      "defense": {
+        "old": 100,
+        "new": 111
+      },
+      "magic_defense": {
+        "old": 60,
+        "new": 89
+      },
+      "ap": {
+        "old": 17500,
+        "new": 28305
+      },
+      "overkill_ap": {
+        "old": 26250,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1550,
+        "new": 6057
+      }
+    },
+    "214": {
+      "hp": {
+        "old": 540,
+        "new": 1093
+      },
+      "magic": {
+        "old": 26,
+        "new": 37
+      },
+      "ap": {
+        "old": 44,
+        "new": 195
+      },
+      "overkill_ap": {
+        "old": 88,
+        "new": 222
+      },
+      "gil": {
+        "old": 42,
+        "new": 82
+      }
+    },
+    "215": {
+      "hp": {
+        "old": 4080,
+        "new": 15236
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 25,
+        "new": 41
+      },
+      "ap": {
+        "old": 830,
+        "new": 2925
+      },
+      "overkill_ap": {
+        "old": 1660,
+        "new": 7775
+      },
+      "gil": {
+        "old": 530,
+        "new": 2116
+      }
+    },
+    "216": {
+      "hp": {
+        "old": 7400,
+        "new": 28567
+      },
+      "magic": {
+        "old": 24,
+        "new": 19
+      },
+      "ap": {
+        "old": 2400,
+        "new": 6659
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 18125
+      },
+      "gil": {
+        "old": 840,
+        "new": 3117
+      }
+    },
+    "217": {
+      "hp": {
+        "old": 2700,
+        "new": 1909
+      },
+      "strength": {
+        "old": 20,
+        "new": 32
+      },
+      "ap": {
+        "old": 520,
+        "new": 1625
+      },
+      "overkill_ap": {
+        "old": 780,
+        "new": 2546
+      },
+      "gil": {
+        "old": 220,
+        "new": 743
+      }
+    },
+    "218": {
+      "hp": {
+        "old": 20000,
+        "new": 25299
+      },
+      "strength": {
+        "old": 40,
+        "new": 31
+      },
+      "magic": {
+        "old": 32,
+        "new": 53
+      },
+      "defense": {
+        "old": 60,
+        "new": 86
+      },
+      "magic_defense": {
+        "old": 20,
+        "new": 17
+      },
+      "ap": {
+        "old": 3200,
+        "new": 14884
+      },
+      "overkill_ap": {
+        "old": 6400,
+        "new": 10064
+      },
+      "gil": {
+        "old": 970,
+        "new": 2312
+      }
+    },
+    "219": {
+      "hp": {
+        "old": 10000,
+        "new": 16429
+      },
+      "magic": {
+        "old": 42,
+        "new": 30
+      },
+      "defense": {
+        "old": 90,
+        "new": 154
+      },
+      "magic_defense": {
+        "old": 30,
+        "new": 56
+      },
+      "ap": {
+        "old": 4300,
+        "new": 15955
+      },
+      "overkill_ap": {
+        "old": 8600,
+        "new": 14034
+      },
+      "gil": {
+        "old": 1300,
+        "new": 3023
+      }
+    },
+    "220": {
+      "hp": {
+        "old": 22222,
+        "new": 45667
+      },
+      "magic": {
+        "old": 24,
+        "new": 34
+      },
+      "defense": {
+        "old": 150,
+        "new": 170
+      },
+      "magic_defense": {
+        "old": 50,
+        "new": 44
+      },
+      "ap": {
+        "old": 3100,
+        "new": 13582
+      },
+      "overkill_ap": {
+        "old": 6200,
+        "new": 11141
+      },
+      "gil": {
+        "old": 1070,
+        "new": 2305
+      }
+    },
+    "221": {
+      "hp": {
+        "old": 12750,
+        "new": 34099
+      },
+      "strength": {
+        "old": 25,
+        "new": 24
+      },
+      "ap": {
+        "old": 540,
+        "new": 1178
+      },
+      "overkill_ap": {
+        "old": 1080,
+        "new": 5305
+      },
+      "gil": {
+        "old": 336,
+        "new": 999
+      }
+    },
+    "223": {
+      "hp": {
+        "old": 13500,
+        "new": 23425
+      },
+      "strength": {
+        "old": 40,
+        "new": 53
+      },
+      "magic": {
+        "old": 43,
+        "new": 63
+      },
+      "defense": {
+        "old": 10,
+        "new": 16
+      },
+      "magic_defense": {
+        "old": 10,
+        "new": 6
+      },
+      "ap": {
+        "old": 6500,
+        "new": 22267
+      },
+      "overkill_ap": {
+        "old": 9750,
+        "new": 29122
+      },
+      "gil": {
+        "old": 2000,
+        "new": 7425
+      }
+    },
+    "224": {
+      "hp": {
+        "old": 48000,
+        "new": 85818
+      },
+      "strength": {
+        "old": 47,
+        "new": 74
+      },
+      "magic": {
+        "old": 52,
+        "new": 71
+      },
+      "defense": {
+        "old": 40,
+        "new": 41
+      },
+      "magic_defense": {
+        "old": 40,
+        "new": 58
+      },
+      "ap": {
+        "old": 20000,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 30000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 2400,
+        "new": 7591
+      }
+    },
+    "239": {
+      "hp": {
+        "old": 7850,
+        "new": 27211
+      },
+      "strength": {
+        "old": 38,
+        "new": 62
+      },
+      "defense": {
+        "old": 50,
+        "new": 93
+      },
+      "magic_defense": {
+        "old": 150,
+        "new": 220
+      },
+      "ap": {
+        "old": 5000,
+        "new": 11179
+      },
+      "overkill_ap": {
+        "old": 10000,
+        "new": 27633
+      },
+      "gil": {
+        "old": 950,
+        "new": 2602
+      }
+    },
+    "240": {
+      "hp": {
+        "old": 13000,
+        "new": 49343
+      },
+      "strength": {
+        "old": 46,
+        "new": 37
+      },
+      "defense": {
+        "old": 30,
+        "new": 49
+      },
+      "magic_defense": {
+        "old": 150,
+        "new": 115
+      },
+      "ap": {
+        "old": 5300,
+        "new": 8102
+      },
+      "overkill_ap": {
+        "old": 10600,
+        "new": 33471
+      },
+      "gil": {
+        "old": 1030,
+        "new": 4032
+      }
+    },
+    "241": {
+      "hp": {
+        "old": 2025,
+        "new": 5850
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 22,
+        "new": 35
+      },
+      "defense": {
+        "old": 100,
+        "new": 89
+      },
+      "ap": {
+        "old": 240,
+        "new": 703
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 2028
+      },
+      "gil": {
+        "old": 340,
+        "new": 1101
+      }
+    },
+    "242": {
+      "hp": {
+        "old": 6700,
+        "new": 13562
+      },
+      "magic": {
+        "old": 47,
+        "new": 83
+      },
+      "defense": {
+        "old": 10,
+        "new": 7
+      },
+      "magic_defense": {
+        "old": 150,
+        "new": 255
+      },
+      "ap": {
+        "old": 7100,
+        "new": 31528
+      },
+      "overkill_ap": {
+        "old": 14200,
+        "new": 55336
+      },
+      "gil": {
+        "old": 1265,
+        "new": 4984
+      }
+    },
+    "243": {
+      "hp": {
+        "old": 2222,
+        "new": 10783
+      },
+      "strength": {
+        "old": 11,
+        "new": 17
+      },
+      "magic": {
+        "old": 24,
+        "new": 26
+      },
+      "defense": {
+        "old": 40,
+        "new": 67
+      },
+      "magic_defense": {
+        "old": 45,
+        "new": 23
+      },
+      "ap": {
+        "old": 1850,
+        "new": 5821
+      },
+      "overkill_ap": {
+        "old": 2775,
+        "new": 7823
+      },
+      "gil": {
+        "old": 620,
+        "new": 1871
+      }
+    },
+    "244": {
+      "hp": {
+        "old": 18000,
+        "new": 63460
+      },
+      "strength": {
+        "old": 40,
+        "new": 54
+      },
+      "defense": {
+        "old": 70,
+        "new": 134
+      },
+      "magic_defense": {
+        "old": 30,
+        "new": 20
+      },
+      "ap": {
+        "old": 8300,
+        "new": 16063
+      },
+      "overkill_ap": {
+        "old": 12450,
+        "new": 13696
+      },
+      "gil": {
+        "old": 1450,
+        "new": 5296
+      }
+    },
+    "245": {
+      "hp": {
+        "old": 550,
+        "new": 1664
+      },
+      "strength": {
+        "old": 24,
+        "new": 41
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 208
+      },
+      "ap": {
+        "old": 240,
+        "new": 1113
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1060
+      },
+      "gil": {
+        "old": 300,
+        "new": 667
+      }
+    },
+    "246": {
+      "hp": {
+        "old": 850,
+        "new": 960
+      },
+      "strength": {
+        "old": 30,
+        "new": 52
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 77
+      },
+      "ap": {
+        "old": 240,
+        "new": 1092
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 740
+      },
+      "gil": {
+        "old": 290,
+        "new": 685
+      }
+    },
+    "247": {
+      "hp": {
+        "old": 380,
+        "new": 1337
+      },
+      "strength": {
+        "old": 1,
+        "new": 2
+      },
+      "magic": {
+        "old": 29,
+        "new": 50
+      },
+      "magic_defense": {
+        "old": 120,
+        "new": 194
+      },
+      "ap": {
+        "old": 240,
+        "new": 388
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1277
+      },
+      "gil": {
+        "old": 320,
+        "new": 415
+      }
+    }
+  }
+}

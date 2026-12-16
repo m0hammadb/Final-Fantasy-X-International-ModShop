@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible problem in FFX International Mod Studio v2.1.0
+body:
+  - type: markdown
+    attributes:
+      value: "Developed by Mohammad Bashirinia. Do not attach game binaries, ISOs or private paths."
+  - type: input
+    id: version
+    attributes:
+      label: Mod Studio version
+      placeholder: "2.1.0"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version and emulator
+      placeholder: "FFX International (Japan), SLPS-25088, PCSX2 version..."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include module, fortune quality, seed and where it freezes if applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behavior
+    validations:
+      required: true

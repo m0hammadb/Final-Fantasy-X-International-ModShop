@@ -1,0 +1,194 @@
+{
+  "format": "ffx-international-studio/1",
+  "table_sha": "96e1e4aa504583a4bd9596a199c1f476f5e7b036cf17e3a608d61156557d31a1",
+  "name": "Dark Aeon EX",
+  "notes": "All Dark Aeons and Penance have twice the HP. Arms unchanged.",
+  "edits": {
+    "334": {
+      "hp": {
+        "old": 800000,
+        "new": 1600000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 148,
+        "new": 163
+      },
+      "magic": {
+        "old": 186,
+        "new": 205
+      }
+    },
+    "335": {
+      "hp": {
+        "old": 1400000,
+        "new": 2800000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 220,
+        "new": 242
+      },
+      "magic": {
+        "old": 177,
+        "new": 195
+      }
+    },
+    "336": {
+      "hp": {
+        "old": 1200000,
+        "new": 2400000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 176,
+        "new": 194
+      },
+      "magic": {
+        "old": 133,
+        "new": 146
+      }
+    },
+    "337": {
+      "hp": {
+        "old": 1100000,
+        "new": 2200000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 173,
+        "new": 190
+      },
+      "magic": {
+        "old": 244,
+        "new": 255
+      }
+    },
+    "338": {
+      "hp": {
+        "old": 4000000,
+        "new": 8000000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 245,
+        "new": 255
+      },
+      "magic": {
+        "old": 222,
+        "new": 244
+      }
+    },
+    "339": {
+      "hp": {
+        "old": 8000000,
+        "new": 16000000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 155,
+        "new": 170
+      }
+    },
+    "340": {
+      "hp": {
+        "old": 1600000,
+        "new": 3200000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 244,
+        "new": 255
+      },
+      "magic": {
+        "old": 131,
+        "new": 144
+      }
+    },
+    "341": {
+      "hp": {
+        "old": 3000000,
+        "new": 6000000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 175,
+        "new": 193
+      },
+      "magic": {
+        "old": 171,
+        "new": 188
+      }
+    },
+    "342": {
+      "hp": {
+        "old": 2500000,
+        "new": 5000000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 186,
+        "new": 205
+      },
+      "magic": {
+        "old": 207,
+        "new": 228
+      }
+    },
+    "343": {
+      "hp": {
+        "old": 2000000,
+        "new": 4000000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      },
+      "strength": {
+        "old": 148,
+        "new": 163
+      },
+      "magic": {
+        "old": 248,
+        "new": 255
+      }
+    },
+    "344": {
+      "hp": {
+        "old": 12000000,
+        "new": 24000000
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      }
+    }
+  }
+}

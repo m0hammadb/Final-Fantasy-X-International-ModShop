@@ -1,0 +1,30 @@
+{
+  "format": "ffx-international-studio/1",
+  "table_sha": "96e1e4aa504583a4bd9596a199c1f476f5e7b036cf17e3a608d61156557d31a1",
+  "name": "Legendary Dinonix",
+  "notes": "The in-game verified HP experiment; plus proposed rewards.",
+  "edits": {
+    "22": {
+      "hp": {
+        "old": 140,
+        "new": 1400
+      },
+      "overkill": {
+        "old": 210,
+        "new": 2100
+      },
+      "ap": {
+        "old": 9,
+        "new": 90
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 180
+      },
+      "gil": {
+        "old": 27,
+        "new": 270
+      }
+    }
+  }
+}

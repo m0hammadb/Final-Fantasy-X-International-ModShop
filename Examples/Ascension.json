@@ -1,0 +1,4246 @@
+{
+  "format": "ffx-international-studio/1",
+  "table_sha": "96e1e4aa504583a4bd9596a199c1f476f5e7b036cf17e3a608d61156557d31a1",
+  "name": "Ascension",
+  "notes": "Regular enemies become much tougher; accelerated progression. Bosses are separately scaled.",
+  "edits": {
+    "1": {
+      "hp": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill": {
+        "old": 360,
+        "new": 1080
+      },
+      "strength": {
+        "old": 19,
+        "new": 25
+      },
+      "ap": {
+        "old": 20,
+        "new": 60
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 120
+      },
+      "gil": {
+        "old": 42,
+        "new": 84
+      }
+    },
+    "2": {
+      "hp": {
+        "old": 400,
+        "new": 1200
+      },
+      "overkill": {
+        "old": 600,
+        "new": 1800
+      },
+      "strength": {
+        "old": 22,
+        "new": 29
+      },
+      "ap": {
+        "old": 48,
+        "new": 144
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 288
+      },
+      "gil": {
+        "old": 97,
+        "new": 194
+      }
+    },
+    "3": {
+      "hp": {
+        "old": 580,
+        "new": 1740
+      },
+      "overkill": {
+        "old": 870,
+        "new": 2610
+      },
+      "strength": {
+        "old": 25,
+        "new": 32
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 165,
+        "new": 330
+      }
+    },
+    "4": {
+      "hp": {
+        "old": 710,
+        "new": 2130
+      },
+      "overkill": {
+        "old": 1065,
+        "new": 3195
+      },
+      "strength": {
+        "old": 29,
+        "new": 38
+      },
+      "ap": {
+        "old": 300,
+        "new": 900
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 1800
+      },
+      "gil": {
+        "old": 172,
+        "new": 344
+      }
+    },
+    "5": {
+      "hp": {
+        "old": 1950,
+        "new": 5850
+      },
+      "overkill": {
+        "old": 2925,
+        "new": 8775
+      },
+      "strength": {
+        "old": 35,
+        "new": 46
+      },
+      "ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 2880
+      },
+      "gil": {
+        "old": 368,
+        "new": 736
+      }
+    },
+    "6": {
+      "hp": {
+        "old": 148,
+        "new": 444
+      },
+      "overkill": {
+        "old": 220,
+        "new": 660
+      },
+      "magic": {
+        "old": 23,
+        "new": 30
+      },
+      "ap": {
+        "old": 32,
+        "new": 96
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 192
+      },
+      "gil": {
+        "old": 62,
+        "new": 124
+      }
+    },
+    "7": {
+      "hp": {
+        "old": 200,
+        "new": 600
+      },
+      "overkill": {
+        "old": 300,
+        "new": 900
+      },
+      "magic": {
+        "old": 16,
+        "new": 21
+      },
+      "ap": {
+        "old": 92,
+        "new": 276
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 552
+      },
+      "gil": {
+        "old": 144,
+        "new": 288
+      }
+    },
+    "8": {
+      "hp": {
+        "old": 880,
+        "new": 2640
+      },
+      "overkill": {
+        "old": 1320,
+        "new": 3960
+      },
+      "magic": {
+        "old": 25,
+        "new": 32
+      },
+      "ap": {
+        "old": 770,
+        "new": 2310
+      },
+      "overkill_ap": {
+        "old": 1540,
+        "new": 4620
+      },
+      "gil": {
+        "old": 610,
+        "new": 1220
+      }
+    },
+    "9": {
+      "hp": {
+        "old": 125,
+        "new": 375
+      },
+      "overkill": {
+        "old": 188,
+        "new": 564
+      },
+      "strength": {
+        "old": 13,
+        "new": 17
+      },
+      "ap": {
+        "old": 2,
+        "new": 6
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 12
+      },
+      "gil": {
+        "old": 16,
+        "new": 32
+      }
+    },
+    "10": {
+      "hp": {
+        "old": 160,
+        "new": 480
+      },
+      "overkill": {
+        "old": 240,
+        "new": 720
+      },
+      "strength": {
+        "old": 16,
+        "new": 21
+      },
+      "ap": {
+        "old": 20,
+        "new": 60
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 120
+      },
+      "gil": {
+        "old": 33,
+        "new": 66
+      }
+    },
+    "11": {
+      "hp": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill": {
+        "old": 360,
+        "new": 1080
+      },
+      "strength": {
+        "old": 17,
+        "new": 22
+      },
+      "ap": {
+        "old": 48,
+        "new": 144
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 288
+      },
+      "gil": {
+        "old": 88,
+        "new": 176
+      }
+    },
+    "12": {
+      "hp": {
+        "old": 400,
+        "new": 1200
+      },
+      "overkill": {
+        "old": 600,
+        "new": 1800
+      },
+      "strength": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 300,
+        "new": 900
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 1800
+      },
+      "gil": {
+        "old": 192,
+        "new": 384
+      }
+    },
+    "13": {
+      "hp": {
+        "old": 450,
+        "new": 1350
+      },
+      "overkill": {
+        "old": 675,
+        "new": 2025
+      },
+      "strength": {
+        "old": 23,
+        "new": 30
+      },
+      "ap": {
+        "old": 310,
+        "new": 930
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 1860
+      },
+      "gil": {
+        "old": 225,
+        "new": 450
+      }
+    },
+    "14": {
+      "hp": {
+        "old": 1000,
+        "new": 3000
+      },
+      "overkill": {
+        "old": 1500,
+        "new": 4500
+      },
+      "strength": {
+        "old": 28,
+        "new": 36
+      },
+      "ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 2880
+      },
+      "gil": {
+        "old": 420,
+        "new": 840
+      }
+    },
+    "15": {
+      "hp": {
+        "old": 1800,
+        "new": 5400
+      },
+      "overkill": {
+        "old": 2700,
+        "new": 8100
+      },
+      "strength": {
+        "old": 32,
+        "new": 42
+      },
+      "ap": {
+        "old": 820,
+        "new": 2460
+      },
+      "overkill_ap": {
+        "old": 1640,
+        "new": 4920
+      },
+      "gil": {
+        "old": 880,
+        "new": 1760
+      }
+    },
+    "16": {
+      "hp": {
+        "old": 315,
+        "new": 945
+      },
+      "overkill": {
+        "old": 473,
+        "new": 1419
+      },
+      "strength": {
+        "old": 3,
+        "new": 4
+      },
+      "magic": {
+        "old": 15,
+        "new": 20
+      },
+      "ap": {
+        "old": 2,
+        "new": 6
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 12
+      },
+      "gil": {
+        "old": 18,
+        "new": 36
+      }
+    },
+    "17": {
+      "hp": {
+        "old": 450,
+        "new": 1350
+      },
+      "overkill": {
+        "old": 675,
+        "new": 2025
+      },
+      "magic": {
+        "old": 17,
+        "new": 22
+      },
+      "ap": {
+        "old": 24,
+        "new": 72
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 144
+      },
+      "gil": {
+        "old": 50,
+        "new": 100
+      }
+    },
+    "18": {
+      "hp": {
+        "old": 600,
+        "new": 1800
+      },
+      "overkill": {
+        "old": 900,
+        "new": 2700
+      },
+      "magic": {
+        "old": 19,
+        "new": 25
+      },
+      "ap": {
+        "old": 48,
+        "new": 144
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 288
+      },
+      "gil": {
+        "old": 93,
+        "new": 186
+      }
+    },
+    "19": {
+      "hp": {
+        "old": 1350,
+        "new": 4050
+      },
+      "overkill": {
+        "old": 2025,
+        "new": 6075
+      },
+      "magic": {
+        "old": 21,
+        "new": 27
+      },
+      "ap": {
+        "old": 300,
+        "new": 900
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 1800
+      },
+      "gil": {
+        "old": 188,
+        "new": 376
+      }
+    },
+    "20": {
+      "hp": {
+        "old": 1500,
+        "new": 4500
+      },
+      "overkill": {
+        "old": 2250,
+        "new": 6750
+      },
+      "magic": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 2880
+      },
+      "gil": {
+        "old": 448,
+        "new": 896
+      }
+    },
+    "21": {
+      "hp": {
+        "old": 12800,
+        "new": 38400
+      },
+      "overkill": {
+        "old": 19200,
+        "new": 57600
+      },
+      "magic": {
+        "old": 30,
+        "new": 39
+      },
+      "ap": {
+        "old": 3750,
+        "new": 11250
+      },
+      "overkill_ap": {
+        "old": 7500,
+        "new": 22500
+      },
+      "gil": {
+        "old": 1080,
+        "new": 2160
+      }
+    },
+    "22": {
+      "hp": {
+        "old": 140,
+        "new": 420
+      },
+      "overkill": {
+        "old": 210,
+        "new": 630
+      },
+      "strength": {
+        "old": 14,
+        "new": 18
+      },
+      "ap": {
+        "old": 9,
+        "new": 27
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 54
+      },
+      "gil": {
+        "old": 27,
+        "new": 54
+      }
+    },
+    "23": {
+      "hp": {
+        "old": 180,
+        "new": 540
+      },
+      "overkill": {
+        "old": 270,
+        "new": 810
+      },
+      "strength": {
+        "old": 15,
+        "new": 20
+      },
+      "ap": {
+        "old": 24,
+        "new": 72
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 144
+      },
+      "gil": {
+        "old": 46,
+        "new": 92
+      }
+    },
+    "24": {
+      "hp": {
+        "old": 200,
+        "new": 600
+      },
+      "overkill": {
+        "old": 300,
+        "new": 900
+      },
+      "strength": {
+        "old": 18,
+        "new": 23
+      },
+      "ap": {
+        "old": 32,
+        "new": 96
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 192
+      },
+      "gil": {
+        "old": 48,
+        "new": 96
+      }
+    },
+    "25": {
+      "hp": {
+        "old": 265,
+        "new": 795
+      },
+      "overkill": {
+        "old": 405,
+        "new": 1215
+      },
+      "strength": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 92,
+        "new": 276
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 552
+      },
+      "gil": {
+        "old": 108,
+        "new": 216
+      }
+    },
+    "26": {
+      "hp": {
+        "old": 370,
+        "new": 1110
+      },
+      "overkill": {
+        "old": 555,
+        "new": 1665
+      },
+      "strength": {
+        "old": 23,
+        "new": 30
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 138,
+        "new": 276
+      }
+    },
+    "27": {
+      "hp": {
+        "old": 900,
+        "new": 2700
+      },
+      "overkill": {
+        "old": 1350,
+        "new": 4050
+      },
+      "strength": {
+        "old": 26,
+        "new": 34
+      },
+      "ap": {
+        "old": 810,
+        "new": 2430
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 4860
+      },
+      "gil": {
+        "old": 480,
+        "new": 960
+      }
+    },
+    "28": {
+      "hp": {
+        "old": 95,
+        "new": 285
+      },
+      "overkill": {
+        "old": 143,
+        "new": 429
+      },
+      "strength": {
+        "old": 9,
+        "new": 12
+      },
+      "ap": {
+        "old": 2,
+        "new": 6
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 12
+      },
+      "gil": {
+        "old": 12,
+        "new": 24
+      }
+    },
+    "29": {
+      "hp": {
+        "old": 200,
+        "new": 600
+      },
+      "overkill": {
+        "old": 300,
+        "new": 900
+      },
+      "strength": {
+        "old": 13,
+        "new": 17
+      },
+      "ap": {
+        "old": 48,
+        "new": 144
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 288
+      },
+      "gil": {
+        "old": 73,
+        "new": 146
+      }
+    },
+    "30": {
+      "hp": {
+        "old": 430,
+        "new": 1290
+      },
+      "overkill": {
+        "old": 645,
+        "new": 1935
+      },
+      "strength": {
+        "old": 16,
+        "new": 21
+      },
+      "ap": {
+        "old": 310,
+        "new": 930
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 1860
+      },
+      "gil": {
+        "old": 240,
+        "new": 480
+      }
+    },
+    "31": {
+      "hp": {
+        "old": 110,
+        "new": 330
+      },
+      "overkill": {
+        "old": 165,
+        "new": 495
+      },
+      "strength": {
+        "old": 8,
+        "new": 10
+      },
+      "ap": {
+        "old": 9,
+        "new": 27
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 54
+      },
+      "gil": {
+        "old": 23,
+        "new": 46
+      }
+    },
+    "32": {
+      "hp": {
+        "old": 200,
+        "new": 600
+      },
+      "overkill": {
+        "old": 300,
+        "new": 900
+      },
+      "strength": {
+        "old": 13,
+        "new": 17
+      },
+      "ap": {
+        "old": 40,
+        "new": 120
+      },
+      "overkill_ap": {
+        "old": 80,
+        "new": 240
+      },
+      "gil": {
+        "old": 62,
+        "new": 124
+      }
+    },
+    "33": {
+      "hp": {
+        "old": 360,
+        "new": 1080
+      },
+      "overkill": {
+        "old": 540,
+        "new": 1620
+      },
+      "strength": {
+        "old": 17,
+        "new": 22
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 142,
+        "new": 284
+      }
+    },
+    "34": {
+      "hp": {
+        "old": 700,
+        "new": 2100
+      },
+      "overkill": {
+        "old": 1050,
+        "new": 3150
+      },
+      "strength": {
+        "old": 22,
+        "new": 29
+      },
+      "ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 2880
+      },
+      "gil": {
+        "old": 320,
+        "new": 640
+      }
+    },
+    "35": {
+      "hp": {
+        "old": 140,
+        "new": 420
+      },
+      "overkill": {
+        "old": 210,
+        "new": 630
+      },
+      "magic": {
+        "old": 18,
+        "new": 23
+      },
+      "ap": {
+        "old": 21,
+        "new": 63
+      },
+      "overkill_ap": {
+        "old": 42,
+        "new": 126
+      },
+      "gil": {
+        "old": 44,
+        "new": 88
+      }
+    },
+    "36": {
+      "hp": {
+        "old": 230,
+        "new": 690
+      },
+      "overkill": {
+        "old": 345,
+        "new": 1035
+      },
+      "magic": {
+        "old": 22,
+        "new": 29
+      },
+      "ap": {
+        "old": 92,
+        "new": 276
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 552
+      },
+      "gil": {
+        "old": 132,
+        "new": 264
+      }
+    },
+    "37": {
+      "hp": {
+        "old": 310,
+        "new": 930
+      },
+      "overkill": {
+        "old": 465,
+        "new": 1395
+      },
+      "magic": {
+        "old": 26,
+        "new": 34
+      },
+      "ap": {
+        "old": 300,
+        "new": 900
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 1800
+      },
+      "gil": {
+        "old": 205,
+        "new": 410
+      }
+    },
+    "38": {
+      "hp": {
+        "old": 2800,
+        "new": 8400
+      },
+      "overkill": {
+        "old": 4200,
+        "new": 12600
+      },
+      "magic": {
+        "old": 38,
+        "new": 49
+      },
+      "ap": {
+        "old": 2200,
+        "new": 6600
+      },
+      "overkill_ap": {
+        "old": 4400,
+        "new": 13200
+      },
+      "gil": {
+        "old": 650,
+        "new": 1300
+      }
+    },
+    "39": {
+      "hp": {
+        "old": 780,
+        "new": 2340
+      },
+      "overkill": {
+        "old": 1170,
+        "new": 3510
+      },
+      "strength": {
+        "old": 18,
+        "new": 23
+      },
+      "ap": {
+        "old": 20,
+        "new": 60
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 120
+      },
+      "gil": {
+        "old": 48,
+        "new": 96
+      }
+    },
+    "40": {
+      "hp": {
+        "old": 4000,
+        "new": 12000
+      },
+      "overkill": {
+        "old": 6000,
+        "new": 18000
+      },
+      "strength": {
+        "old": 28,
+        "new": 36
+      },
+      "ap": {
+        "old": 980,
+        "new": 2940
+      },
+      "overkill_ap": {
+        "old": 1960,
+        "new": 5880
+      },
+      "gil": {
+        "old": 520,
+        "new": 1040
+      }
+    },
+    "45": {
+      "hp": {
+        "old": 18000,
+        "new": 54000
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 37,
+        "new": 48
+      },
+      "magic": {
+        "old": 35,
+        "new": 46
+      },
+      "ap": {
+        "old": 1200,
+        "new": 3600
+      },
+      "overkill_ap": {
+        "old": 1800,
+        "new": 5400
+      },
+      "gil": {
+        "old": 1200,
+        "new": 2400
+      }
+    },
+    "46": {
+      "hp": {
+        "old": 45000,
+        "new": 135000
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 30,
+        "new": 39
+      },
+      "magic": {
+        "old": 28,
+        "new": 36
+      },
+      "ap": {
+        "old": 2000,
+        "new": 6000
+      },
+      "overkill_ap": {
+        "old": 3000,
+        "new": 9000
+      },
+      "gil": {
+        "old": 1000,
+        "new": 2000
+      }
+    },
+    "47": {
+      "hp": {
+        "old": 80000,
+        "new": 240000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 55,
+        "new": 72
+      },
+      "magic": {
+        "old": 50,
+        "new": 65
+      },
+      "ap": {
+        "old": 22000,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 33000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 2200,
+        "new": 4400
+      }
+    },
+    "48": {
+      "hp": {
+        "old": 12000,
+        "new": 36000
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "magic": {
+        "old": 5,
+        "new": 6
+      },
+      "ap": {
+        "old": 2700,
+        "new": 8100
+      },
+      "overkill_ap": {
+        "old": 4050,
+        "new": 12150
+      },
+      "gil": {
+        "old": 1300,
+        "new": 2600
+      }
+    },
+    "49": {
+      "hp": {
+        "old": 42300,
+        "new": 126900
+      },
+      "overkill": {
+        "old": 8848,
+        "new": 26544
+      },
+      "strength": {
+        "old": 45,
+        "new": 58
+      },
+      "magic": {
+        "old": 5,
+        "new": 6
+      },
+      "ap": {
+        "old": 6000,
+        "new": 18000
+      },
+      "overkill_ap": {
+        "old": 9000,
+        "new": 27000
+      },
+      "gil": {
+        "old": 2400,
+        "new": 4800
+      }
+    },
+    "50": {
+      "hp": {
+        "old": 9999,
+        "new": 29997
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 1450,
+        "new": 4350
+      },
+      "overkill_ap": {
+        "old": 2175,
+        "new": 6525
+      },
+      "gil": {
+        "old": 810,
+        "new": 1620
+      }
+    },
+    "51": {
+      "hp": {
+        "old": 1680,
+        "new": 5040
+      },
+      "overkill": {
+        "old": 2108,
+        "new": 6324
+      },
+      "strength": {
+        "old": 26,
+        "new": 34
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 650,
+        "new": 1950
+      },
+      "overkill_ap": {
+        "old": 975,
+        "new": 2925
+      },
+      "gil": {
+        "old": 410,
+        "new": 820
+      }
+    },
+    "52": {
+      "hp": {
+        "old": 5100,
+        "new": 15300
+      },
+      "overkill": {
+        "old": 7500,
+        "new": 22500
+      },
+      "strength": {
+        "old": 33,
+        "new": 43
+      },
+      "magic": {
+        "old": 52,
+        "new": 68
+      },
+      "ap": {
+        "old": 730,
+        "new": 2190
+      },
+      "overkill_ap": {
+        "old": 1095,
+        "new": 3285
+      },
+      "gil": {
+        "old": 420,
+        "new": 840
+      }
+    },
+    "53": {
+      "hp": {
+        "old": 3000,
+        "new": 9000
+      },
+      "overkill": {
+        "old": 2108,
+        "new": 6324
+      },
+      "strength": {
+        "old": 30,
+        "new": 39
+      },
+      "magic": {
+        "old": 25,
+        "new": 32
+      },
+      "ap": {
+        "old": 830,
+        "new": 2490
+      },
+      "overkill_ap": {
+        "old": 1245,
+        "new": 3735
+      },
+      "gil": {
+        "old": 535,
+        "new": 1070
+      }
+    },
+    "54": {
+      "hp": {
+        "old": 10000,
+        "new": 30000
+      },
+      "overkill": {
+        "old": 7500,
+        "new": 22500
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 600,
+        "new": 1800
+      },
+      "overkill_ap": {
+        "old": 900,
+        "new": 2700
+      },
+      "gil": {
+        "old": 330,
+        "new": 660
+      }
+    },
+    "55": {
+      "hp": {
+        "old": 1875,
+        "new": 5625
+      },
+      "overkill": {
+        "old": 560,
+        "new": 1680
+      },
+      "strength": {
+        "old": 22,
+        "new": 29
+      },
+      "magic": {
+        "old": 3,
+        "new": 4
+      },
+      "ap": {
+        "old": 42,
+        "new": 126
+      },
+      "overkill_ap": {
+        "old": 63,
+        "new": 189
+      },
+      "gil": {
+        "old": 105,
+        "new": 210
+      }
+    },
+    "56": {
+      "hp": {
+        "old": 8700,
+        "new": 26100
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 36,
+        "new": 47
+      },
+      "magic": {
+        "old": 21,
+        "new": 27
+      },
+      "ap": {
+        "old": 1320,
+        "new": 3960
+      },
+      "overkill_ap": {
+        "old": 1980,
+        "new": 5940
+      },
+      "gil": {
+        "old": 720,
+        "new": 1440
+      }
+    },
+    "57": {
+      "hp": {
+        "old": 9500,
+        "new": 28500
+      },
+      "overkill": {
+        "old": 6972,
+        "new": 20916
+      },
+      "strength": {
+        "old": 41,
+        "new": 53
+      },
+      "magic": {
+        "old": 23,
+        "new": 30
+      },
+      "ap": {
+        "old": 2600,
+        "new": 7800
+      },
+      "overkill_ap": {
+        "old": 3900,
+        "new": 11700
+      },
+      "gil": {
+        "old": 730,
+        "new": 1460
+      }
+    },
+    "59": {
+      "hp": {
+        "old": 255,
+        "new": 765
+      },
+      "overkill": {
+        "old": 383,
+        "new": 1149
+      },
+      "strength": {
+        "old": 20,
+        "new": 26
+      },
+      "magic": {
+        "old": 21,
+        "new": 27
+      },
+      "ap": {
+        "old": 24,
+        "new": 72
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 144
+      },
+      "gil": {
+        "old": 60,
+        "new": 120
+      }
+    },
+    "60": {
+      "hp": {
+        "old": 275,
+        "new": 825
+      },
+      "overkill": {
+        "old": 413,
+        "new": 1239
+      },
+      "strength": {
+        "old": 23,
+        "new": 30
+      },
+      "magic": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 32,
+        "new": 96
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 192
+      },
+      "gil": {
+        "old": 72,
+        "new": 144
+      }
+    },
+    "61": {
+      "hp": {
+        "old": 445,
+        "new": 1335
+      },
+      "overkill": {
+        "old": 668,
+        "new": 2004
+      },
+      "strength": {
+        "old": 32,
+        "new": 42
+      },
+      "magic": {
+        "old": 35,
+        "new": 46
+      },
+      "ap": {
+        "old": 92,
+        "new": 276
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 552
+      },
+      "gil": {
+        "old": 112,
+        "new": 224
+      }
+    },
+    "62": {
+      "hp": {
+        "old": 680,
+        "new": 2040
+      },
+      "overkill": {
+        "old": 1020,
+        "new": 3060
+      },
+      "strength": {
+        "old": 36,
+        "new": 47
+      },
+      "magic": {
+        "old": 42,
+        "new": 55
+      },
+      "ap": {
+        "old": 310,
+        "new": 930
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 1860
+      },
+      "gil": {
+        "old": 270,
+        "new": 540
+      }
+    },
+    "63": {
+      "hp": {
+        "old": 2000,
+        "new": 6000
+      },
+      "overkill": {
+        "old": 3000,
+        "new": 9000
+      },
+      "strength": {
+        "old": 43,
+        "new": 56
+      },
+      "magic": {
+        "old": 50,
+        "new": 65
+      },
+      "ap": {
+        "old": 810,
+        "new": 2430
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 4860
+      },
+      "gil": {
+        "old": 602,
+        "new": 1204
+      }
+    },
+    "64": {
+      "hp": {
+        "old": 27000,
+        "new": 81000
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 32,
+        "new": 42
+      },
+      "magic": {
+        "old": 32,
+        "new": 42
+      },
+      "ap": {
+        "old": 2200,
+        "new": 6600
+      },
+      "overkill_ap": {
+        "old": 3300,
+        "new": 9900
+      },
+      "gil": {
+        "old": 1500,
+        "new": 3000
+      }
+    },
+    "65": {
+      "hp": {
+        "old": 64000,
+        "new": 192000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 36,
+        "new": 47
+      },
+      "magic": {
+        "old": 42,
+        "new": 55
+      },
+      "ap": {
+        "old": 21000,
+        "new": 63000
+      },
+      "overkill_ap": {
+        "old": 31500,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1900,
+        "new": 3800
+      }
+    },
+    "66": {
+      "hp": {
+        "old": 9400,
+        "new": 28200
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 28,
+        "new": 36
+      },
+      "ap": {
+        "old": 1080,
+        "new": 3240
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 4860
+      },
+      "gil": {
+        "old": 980,
+        "new": 1960
+      }
+    },
+    "67": {
+      "hp": {
+        "old": 17000,
+        "new": 51000
+      },
+      "overkill": {
+        "old": 6972,
+        "new": 20916
+      },
+      "strength": {
+        "old": 34,
+        "new": 44
+      },
+      "ap": {
+        "old": 1860,
+        "new": 5580
+      },
+      "overkill_ap": {
+        "old": 2790,
+        "new": 8370
+      },
+      "gil": {
+        "old": 730,
+        "new": 1460
+      }
+    },
+    "77": {
+      "hp": {
+        "old": 300,
+        "new": 900
+      },
+      "overkill": {
+        "old": 450,
+        "new": 1350
+      },
+      "magic": {
+        "old": 18,
+        "new": 23
+      },
+      "ap": {
+        "old": 9,
+        "new": 27
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 54
+      },
+      "gil": {
+        "old": 33,
+        "new": 66
+      }
+    },
+    "78": {
+      "hp": {
+        "old": 390,
+        "new": 1170
+      },
+      "overkill": {
+        "old": 585,
+        "new": 1755
+      },
+      "magic": {
+        "old": 22,
+        "new": 29
+      },
+      "ap": {
+        "old": 20,
+        "new": 60
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 120
+      },
+      "gil": {
+        "old": 48,
+        "new": 96
+      }
+    },
+    "79": {
+      "hp": {
+        "old": 450,
+        "new": 1350
+      },
+      "overkill": {
+        "old": 675,
+        "new": 2025
+      },
+      "magic": {
+        "old": 23,
+        "new": 30
+      },
+      "ap": {
+        "old": 32,
+        "new": 96
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 192
+      },
+      "gil": {
+        "old": 55,
+        "new": 110
+      }
+    },
+    "80": {
+      "hp": {
+        "old": 1200,
+        "new": 3600
+      },
+      "overkill": {
+        "old": 1800,
+        "new": 5400
+      },
+      "magic": {
+        "old": 32,
+        "new": 42
+      },
+      "ap": {
+        "old": 92,
+        "new": 276
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 552
+      },
+      "gil": {
+        "old": 107,
+        "new": 214
+      }
+    },
+    "81": {
+      "hp": {
+        "old": 1500,
+        "new": 4500
+      },
+      "overkill": {
+        "old": 2250,
+        "new": 6750
+      },
+      "magic": {
+        "old": 27,
+        "new": 35
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 180,
+        "new": 360
+      }
+    },
+    "82": {
+      "hp": {
+        "old": 1800,
+        "new": 5400
+      },
+      "overkill": {
+        "old": 2700,
+        "new": 8100
+      },
+      "magic": {
+        "old": 30,
+        "new": 39
+      },
+      "ap": {
+        "old": 810,
+        "new": 2430
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 4860
+      },
+      "gil": {
+        "old": 520,
+        "new": 1040
+      }
+    },
+    "83": {
+      "hp": {
+        "old": 7600,
+        "new": 22800
+      },
+      "overkill": {
+        "old": 11400,
+        "new": 34200
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 3150,
+        "new": 9450
+      },
+      "overkill_ap": {
+        "old": 6300,
+        "new": 18900
+      },
+      "gil": {
+        "old": 1040,
+        "new": 2080
+      }
+    },
+    "84": {
+      "hp": {
+        "old": 8700,
+        "new": 26100
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 28,
+        "new": 36
+      },
+      "ap": {
+        "old": 970,
+        "new": 2910
+      },
+      "overkill_ap": {
+        "old": 1455,
+        "new": 4365
+      },
+      "gil": {
+        "old": 950,
+        "new": 1900
+      }
+    },
+    "85": {
+      "hp": {
+        "old": 23000,
+        "new": 69000
+      },
+      "overkill": {
+        "old": 6972,
+        "new": 20916
+      },
+      "strength": {
+        "old": 43,
+        "new": 56
+      },
+      "magic": {
+        "old": 37,
+        "new": 48
+      },
+      "ap": {
+        "old": 6540,
+        "new": 19620
+      },
+      "overkill_ap": {
+        "old": 9810,
+        "new": 29430
+      },
+      "gil": {
+        "old": 1350,
+        "new": 2700
+      }
+    },
+    "86": {
+      "hp": {
+        "old": 67500,
+        "new": 202500
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 46,
+        "new": 60
+      },
+      "magic": {
+        "old": 44,
+        "new": 57
+      },
+      "ap": {
+        "old": 16800,
+        "new": 50400
+      },
+      "overkill_ap": {
+        "old": 25200,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1850,
+        "new": 3700
+      }
+    },
+    "87": {
+      "hp": {
+        "old": 5250,
+        "new": 15750
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 25,
+        "new": 32
+      },
+      "magic": {
+        "old": 22,
+        "new": 29
+      },
+      "ap": {
+        "old": 1220,
+        "new": 3660
+      },
+      "overkill_ap": {
+        "old": 1830,
+        "new": 5490
+      },
+      "gil": {
+        "old": 970,
+        "new": 1940
+      }
+    },
+    "88": {
+      "hp": {
+        "old": 9800,
+        "new": 29400
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 34,
+        "new": 44
+      },
+      "magic": {
+        "old": 32,
+        "new": 42
+      },
+      "ap": {
+        "old": 1200,
+        "new": 3600
+      },
+      "overkill_ap": {
+        "old": 1800,
+        "new": 5400
+      },
+      "gil": {
+        "old": 1000,
+        "new": 2000
+      }
+    },
+    "89": {
+      "hp": {
+        "old": 6000,
+        "new": 18000
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 38,
+        "new": 49
+      },
+      "magic": {
+        "old": 26,
+        "new": 34
+      },
+      "ap": {
+        "old": 1300,
+        "new": 3900
+      },
+      "overkill_ap": {
+        "old": 1950,
+        "new": 5850
+      },
+      "gil": {
+        "old": 1100,
+        "new": 2200
+      }
+    },
+    "90": {
+      "hp": {
+        "old": 13000,
+        "new": 39000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 42,
+        "new": 55
+      },
+      "magic": {
+        "old": 38,
+        "new": 49
+      },
+      "ap": {
+        "old": 6500,
+        "new": 19500
+      },
+      "overkill_ap": {
+        "old": 9750,
+        "new": 29250
+      },
+      "gil": {
+        "old": 2030,
+        "new": 4060
+      }
+    },
+    "91": {
+      "hp": {
+        "old": 1280,
+        "new": 3840
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 25,
+        "new": 32
+      },
+      "ap": {
+        "old": 310,
+        "new": 930
+      },
+      "overkill_ap": {
+        "old": 465,
+        "new": 1395
+      },
+      "gil": {
+        "old": 600,
+        "new": 1200
+      }
+    },
+    "94": {
+      "hp": {
+        "old": 3700,
+        "new": 11100
+      },
+      "overkill": {
+        "old": 5550,
+        "new": 16650
+      },
+      "strength": {
+        "old": 31,
+        "new": 40
+      },
+      "magic": {
+        "old": 28,
+        "new": 36
+      },
+      "ap": {
+        "old": 830,
+        "new": 2490
+      },
+      "overkill_ap": {
+        "old": 1245,
+        "new": 3735
+      },
+      "gil": {
+        "old": 530,
+        "new": 1060
+      }
+    },
+    "95": {
+      "hp": {
+        "old": 45000,
+        "new": 135000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 33,
+        "new": 43
+      },
+      "magic": {
+        "old": 99,
+        "new": 129
+      },
+      "ap": {
+        "old": 11000,
+        "new": 33000
+      },
+      "overkill_ap": {
+        "old": 16500,
+        "new": 49500
+      },
+      "gil": {
+        "old": 1470,
+        "new": 2940
+      }
+    },
+    "96": {
+      "hp": {
+        "old": 2800,
+        "new": 8400
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 31,
+        "new": 40
+      },
+      "ap": {
+        "old": 540,
+        "new": 1620
+      },
+      "overkill_ap": {
+        "old": 810,
+        "new": 2430
+      },
+      "gil": {
+        "old": 800,
+        "new": 1600
+      }
+    },
+    "97": {
+      "hp": {
+        "old": 5500,
+        "new": 16500
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 36,
+        "new": 47
+      },
+      "ap": {
+        "old": 820,
+        "new": 2460
+      },
+      "overkill_ap": {
+        "old": 1230,
+        "new": 3690
+      },
+      "gil": {
+        "old": 673,
+        "new": 1346
+      }
+    },
+    "98": {
+      "hp": {
+        "old": 8700,
+        "new": 26100
+      },
+      "overkill": {
+        "old": 5384,
+        "new": 16152
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "ap": {
+        "old": 950,
+        "new": 2850
+      },
+      "overkill_ap": {
+        "old": 1425,
+        "new": 4275
+      },
+      "gil": {
+        "old": 880,
+        "new": 1760
+      }
+    },
+    "181": {
+      "hp": {
+        "old": 3600,
+        "new": 10800
+      },
+      "overkill": {
+        "old": 924,
+        "new": 2772
+      },
+      "strength": {
+        "old": 30,
+        "new": 39
+      },
+      "ap": {
+        "old": 800,
+        "new": 2400
+      },
+      "overkill_ap": {
+        "old": 1200,
+        "new": 3600
+      },
+      "gil": {
+        "old": 600,
+        "new": 1200
+      }
+    },
+    "182": {
+      "hp": {
+        "old": 36000,
+        "new": 108000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 7800,
+        "new": 23400
+      },
+      "overkill_ap": {
+        "old": 11700,
+        "new": 35100
+      },
+      "gil": {
+        "old": 1111,
+        "new": 2222
+      }
+    },
+    "184": {
+      "hp": {
+        "old": 36000,
+        "new": 108000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 7800,
+        "new": 23400
+      },
+      "overkill_ap": {
+        "old": 11700,
+        "new": 35100
+      },
+      "gil": {
+        "old": 1111,
+        "new": 2222
+      }
+    },
+    "185": {
+      "hp": {
+        "old": 2025,
+        "new": 6075
+      },
+      "overkill": {
+        "old": 924,
+        "new": 2772
+      },
+      "strength": {
+        "old": 14,
+        "new": 18
+      },
+      "magic": {
+        "old": 35,
+        "new": 46
+      },
+      "ap": {
+        "old": 140,
+        "new": 420
+      },
+      "overkill_ap": {
+        "old": 210,
+        "new": 630
+      },
+      "gil": {
+        "old": 125,
+        "new": 250
+      }
+    },
+    "186": {
+      "hp": {
+        "old": 5800,
+        "new": 17400
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 27,
+        "new": 35
+      },
+      "magic": {
+        "old": 48,
+        "new": 62
+      },
+      "ap": {
+        "old": 1380,
+        "new": 4140
+      },
+      "overkill_ap": {
+        "old": 2070,
+        "new": 6210
+      },
+      "gil": {
+        "old": 750,
+        "new": 1500
+      }
+    },
+    "187": {
+      "hp": {
+        "old": 54400,
+        "new": 163200
+      },
+      "overkill": {
+        "old": 11036,
+        "new": 33108
+      },
+      "strength": {
+        "old": 38,
+        "new": 49
+      },
+      "magic": {
+        "old": 31,
+        "new": 40
+      },
+      "ap": {
+        "old": 12500,
+        "new": 37500
+      },
+      "overkill_ap": {
+        "old": 18750,
+        "new": 56250
+      },
+      "gil": {
+        "old": 2200,
+        "new": 4400
+      }
+    },
+    "188": {
+      "hp": {
+        "old": 56000,
+        "new": 168000
+      },
+      "overkill": {
+        "old": 11036,
+        "new": 33108
+      },
+      "strength": {
+        "old": 13,
+        "new": 17
+      },
+      "magic": {
+        "old": 38,
+        "new": 49
+      },
+      "ap": {
+        "old": 19500,
+        "new": 58500
+      },
+      "overkill_ap": {
+        "old": 29250,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1780,
+        "new": 3560
+      }
+    },
+    "189": {
+      "hp": {
+        "old": 7200,
+        "new": 21600
+      },
+      "overkill": {
+        "old": 924,
+        "new": 2772
+      },
+      "strength": {
+        "old": 22,
+        "new": 29
+      },
+      "magic": {
+        "old": 14,
+        "new": 18
+      },
+      "ap": {
+        "old": 180,
+        "new": 540
+      },
+      "overkill_ap": {
+        "old": 270,
+        "new": 810
+      },
+      "gil": {
+        "old": 520,
+        "new": 1040
+      }
+    },
+    "190": {
+      "hp": {
+        "old": 31000,
+        "new": 93000
+      },
+      "overkill": {
+        "old": 5384,
+        "new": 16152
+      },
+      "strength": {
+        "old": 34,
+        "new": 44
+      },
+      "magic": {
+        "old": 40,
+        "new": 52
+      },
+      "ap": {
+        "old": 6230,
+        "new": 18690
+      },
+      "overkill_ap": {
+        "old": 9345,
+        "new": 28035
+      },
+      "gil": {
+        "old": 1200,
+        "new": 2400
+      }
+    },
+    "191": {
+      "hp": {
+        "old": 2700,
+        "new": 8100
+      },
+      "overkill": {
+        "old": 2108,
+        "new": 6324
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "magic": {
+        "old": 32,
+        "new": 42
+      },
+      "ap": {
+        "old": 1870,
+        "new": 5610
+      },
+      "overkill_ap": {
+        "old": 2805,
+        "new": 8415
+      },
+      "gil": {
+        "old": 1300,
+        "new": 2600
+      }
+    },
+    "192": {
+      "hp": {
+        "old": 3700,
+        "new": 11100
+      },
+      "overkill": {
+        "old": 5550,
+        "new": 16650
+      },
+      "strength": {
+        "old": 43,
+        "new": 56
+      },
+      "magic": {
+        "old": 38,
+        "new": 49
+      },
+      "ap": {
+        "old": 3200,
+        "new": 9600
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 14400
+      },
+      "gil": {
+        "old": 1080,
+        "new": 2160
+      }
+    },
+    "193": {
+      "hp": {
+        "old": 850,
+        "new": 2550
+      },
+      "overkill": {
+        "old": 560,
+        "new": 1680
+      },
+      "strength": {
+        "old": 19,
+        "new": 25
+      },
+      "magic": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 22,
+        "new": 66
+      },
+      "overkill_ap": {
+        "old": 44,
+        "new": 132
+      },
+      "gil": {
+        "old": 70,
+        "new": 140
+      }
+    },
+    "194": {
+      "hp": {
+        "old": 7500,
+        "new": 22500
+      },
+      "overkill": {
+        "old": 5384,
+        "new": 16152
+      },
+      "strength": {
+        "old": 26,
+        "new": 34
+      },
+      "magic": {
+        "old": 24,
+        "new": 31
+      },
+      "ap": {
+        "old": 1350,
+        "new": 4050
+      },
+      "overkill_ap": {
+        "old": 2700,
+        "new": 8100
+      },
+      "gil": {
+        "old": 540,
+        "new": 1080
+      }
+    },
+    "195": {
+      "hp": {
+        "old": 4200,
+        "new": 12600
+      },
+      "overkill": {
+        "old": 2108,
+        "new": 6324
+      },
+      "strength": {
+        "old": 30,
+        "new": 39
+      },
+      "ap": {
+        "old": 1870,
+        "new": 5610
+      },
+      "overkill_ap": {
+        "old": 2805,
+        "new": 8415
+      },
+      "gil": {
+        "old": 1300,
+        "new": 2600
+      }
+    },
+    "196": {
+      "hp": {
+        "old": 6200,
+        "new": 18600
+      },
+      "overkill": {
+        "old": 8848,
+        "new": 26544
+      },
+      "strength": {
+        "old": 34,
+        "new": 44
+      },
+      "ap": {
+        "old": 3200,
+        "new": 9600
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 14400
+      },
+      "gil": {
+        "old": 1080,
+        "new": 2160
+      }
+    },
+    "197": {
+      "hp": {
+        "old": 1400,
+        "new": 4200
+      },
+      "overkill": {
+        "old": 2100,
+        "new": 6300
+      },
+      "strength": {
+        "old": 20,
+        "new": 26
+      },
+      "magic": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 420,
+        "new": 1260
+      },
+      "overkill_ap": {
+        "old": 840,
+        "new": 2520
+      },
+      "gil": {
+        "old": 460,
+        "new": 920
+      }
+    },
+    "198": {
+      "hp": {
+        "old": 3300,
+        "new": 9900
+      },
+      "overkill": {
+        "old": 4950,
+        "new": 14850
+      },
+      "strength": {
+        "old": 28,
+        "new": 36
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 1200,
+        "new": 3600
+      },
+      "overkill_ap": {
+        "old": 2400,
+        "new": 7200
+      },
+      "gil": {
+        "old": 540,
+        "new": 1080
+      }
+    },
+    "199": {
+      "hp": {
+        "old": 1400,
+        "new": 4200
+      },
+      "overkill": {
+        "old": 2100,
+        "new": 6300
+      },
+      "strength": {
+        "old": 20,
+        "new": 26
+      },
+      "magic": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 420,
+        "new": 1260
+      },
+      "overkill_ap": {
+        "old": 840,
+        "new": 2520
+      },
+      "gil": {
+        "old": 460,
+        "new": 920
+      }
+    },
+    "200": {
+      "hp": {
+        "old": 3300,
+        "new": 9900
+      },
+      "overkill": {
+        "old": 4950,
+        "new": 14850
+      },
+      "strength": {
+        "old": 28,
+        "new": 36
+      },
+      "magic": {
+        "old": 33,
+        "new": 43
+      },
+      "ap": {
+        "old": 1200,
+        "new": 3600
+      },
+      "overkill_ap": {
+        "old": 2400,
+        "new": 7200
+      },
+      "gil": {
+        "old": 540,
+        "new": 1080
+      }
+    },
+    "207": {
+      "hp": {
+        "old": 500,
+        "new": 1500
+      },
+      "overkill": {
+        "old": 750,
+        "new": 2250
+      },
+      "strength": {
+        "old": 19,
+        "new": 25
+      },
+      "ap": {
+        "old": 350,
+        "new": 1050
+      },
+      "overkill_ap": {
+        "old": 525,
+        "new": 1575
+      },
+      "gil": {
+        "old": 1500,
+        "new": 3000
+      }
+    },
+    "208": {
+      "hp": {
+        "old": 800,
+        "new": 2400
+      },
+      "overkill": {
+        "old": 1200,
+        "new": 3600
+      },
+      "strength": {
+        "old": 23,
+        "new": 30
+      },
+      "ap": {
+        "old": 8000,
+        "new": 24000
+      },
+      "overkill_ap": {
+        "old": 12000,
+        "new": 36000
+      },
+      "gil": {
+        "old": 1500,
+        "new": 3000
+      }
+    },
+    "209": {
+      "hp": {
+        "old": 1498,
+        "new": 4494
+      },
+      "overkill": {
+        "old": 924,
+        "new": 2772
+      },
+      "strength": {
+        "old": 10,
+        "new": 13
+      },
+      "magic": {
+        "old": 19,
+        "new": 25
+      },
+      "ap": {
+        "old": 262,
+        "new": 786
+      },
+      "overkill_ap": {
+        "old": 393,
+        "new": 1179
+      },
+      "gil": {
+        "old": 330,
+        "new": 660
+      }
+    },
+    "210": {
+      "hp": {
+        "old": 95000,
+        "new": 285000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 42,
+        "new": 55
+      },
+      "magic": {
+        "old": 38,
+        "new": 49
+      },
+      "ap": {
+        "old": 17500,
+        "new": 52500
+      },
+      "overkill_ap": {
+        "old": 26250,
+        "new": 65535
+      },
+      "gil": {
+        "old": 1550,
+        "new": 3100
+      }
+    },
+    "214": {
+      "hp": {
+        "old": 540,
+        "new": 1620
+      },
+      "overkill": {
+        "old": 810,
+        "new": 2430
+      },
+      "magic": {
+        "old": 26,
+        "new": 34
+      },
+      "ap": {
+        "old": 44,
+        "new": 132
+      },
+      "overkill_ap": {
+        "old": 88,
+        "new": 264
+      },
+      "gil": {
+        "old": 42,
+        "new": 84
+      }
+    },
+    "215": {
+      "hp": {
+        "old": 4080,
+        "new": 12240
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "magic": {
+        "old": 25,
+        "new": 32
+      },
+      "ap": {
+        "old": 830,
+        "new": 2490
+      },
+      "overkill_ap": {
+        "old": 1660,
+        "new": 4980
+      },
+      "gil": {
+        "old": 530,
+        "new": 1060
+      }
+    },
+    "216": {
+      "hp": {
+        "old": 7400,
+        "new": 22200
+      },
+      "overkill": {
+        "old": 11100,
+        "new": 33300
+      },
+      "magic": {
+        "old": 24,
+        "new": 31
+      },
+      "ap": {
+        "old": 2400,
+        "new": 7200
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 14400
+      },
+      "gil": {
+        "old": 840,
+        "new": 1680
+      }
+    },
+    "217": {
+      "hp": {
+        "old": 2700,
+        "new": 8100
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 20,
+        "new": 26
+      },
+      "ap": {
+        "old": 520,
+        "new": 1560
+      },
+      "overkill_ap": {
+        "old": 780,
+        "new": 2340
+      },
+      "gil": {
+        "old": 220,
+        "new": 440
+      }
+    },
+    "218": {
+      "hp": {
+        "old": 20000,
+        "new": 60000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "magic": {
+        "old": 32,
+        "new": 42
+      },
+      "ap": {
+        "old": 3200,
+        "new": 9600
+      },
+      "overkill_ap": {
+        "old": 6400,
+        "new": 19200
+      },
+      "gil": {
+        "old": 970,
+        "new": 1940
+      }
+    },
+    "219": {
+      "hp": {
+        "old": 10000,
+        "new": 30000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "magic": {
+        "old": 42,
+        "new": 55
+      },
+      "ap": {
+        "old": 4300,
+        "new": 12900
+      },
+      "overkill_ap": {
+        "old": 8600,
+        "new": 25800
+      },
+      "gil": {
+        "old": 1300,
+        "new": 2600
+      }
+    },
+    "220": {
+      "hp": {
+        "old": 22222,
+        "new": 66666
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "magic": {
+        "old": 24,
+        "new": 31
+      },
+      "ap": {
+        "old": 3100,
+        "new": 9300
+      },
+      "overkill_ap": {
+        "old": 6200,
+        "new": 18600
+      },
+      "gil": {
+        "old": 1070,
+        "new": 2140
+      }
+    },
+    "221": {
+      "hp": {
+        "old": 12750,
+        "new": 38250
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 4296
+      },
+      "strength": {
+        "old": 25,
+        "new": 32
+      },
+      "ap": {
+        "old": 540,
+        "new": 1620
+      },
+      "overkill_ap": {
+        "old": 1080,
+        "new": 3240
+      },
+      "gil": {
+        "old": 336,
+        "new": 672
+      }
+    },
+    "223": {
+      "hp": {
+        "old": 13500,
+        "new": 40500
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 12180
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "magic": {
+        "old": 43,
+        "new": 56
+      },
+      "ap": {
+        "old": 6500,
+        "new": 19500
+      },
+      "overkill_ap": {
+        "old": 9750,
+        "new": 29250
+      },
+      "gil": {
+        "old": 2000,
+        "new": 4000
+      }
+    },
+    "224": {
+      "hp": {
+        "old": 48000,
+        "new": 144000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 47,
+        "new": 61
+      },
+      "magic": {
+        "old": 52,
+        "new": 68
+      },
+      "ap": {
+        "old": 20000,
+        "new": 60000
+      },
+      "overkill_ap": {
+        "old": 30000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 2400,
+        "new": 4800
+      }
+    },
+    "239": {
+      "hp": {
+        "old": 7850,
+        "new": 23550
+      },
+      "overkill": {
+        "old": 11775,
+        "new": 35325
+      },
+      "strength": {
+        "old": 38,
+        "new": 49
+      },
+      "ap": {
+        "old": 5000,
+        "new": 15000
+      },
+      "overkill_ap": {
+        "old": 10000,
+        "new": 30000
+      },
+      "gil": {
+        "old": 950,
+        "new": 1900
+      }
+    },
+    "240": {
+      "hp": {
+        "old": 13000,
+        "new": 39000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 46,
+        "new": 60
+      },
+      "ap": {
+        "old": 5300,
+        "new": 15900
+      },
+      "overkill_ap": {
+        "old": 10600,
+        "new": 31800
+      },
+      "gil": {
+        "old": 1030,
+        "new": 2060
+      }
+    },
+    "241": {
+      "hp": {
+        "old": 2025,
+        "new": 6075
+      },
+      "overkill": {
+        "old": 3038,
+        "new": 9114
+      },
+      "magic": {
+        "old": 22,
+        "new": 29
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 340,
+        "new": 680
+      }
+    },
+    "242": {
+      "hp": {
+        "old": 6700,
+        "new": 20100
+      },
+      "overkill": {
+        "old": 10050,
+        "new": 30150
+      },
+      "magic": {
+        "old": 47,
+        "new": 61
+      },
+      "ap": {
+        "old": 7100,
+        "new": 21300
+      },
+      "overkill_ap": {
+        "old": 14200,
+        "new": 42600
+      },
+      "gil": {
+        "old": 1265,
+        "new": 2530
+      }
+    },
+    "243": {
+      "hp": {
+        "old": 2222,
+        "new": 6666
+      },
+      "overkill": {
+        "old": 2108,
+        "new": 6324
+      },
+      "strength": {
+        "old": 11,
+        "new": 14
+      },
+      "magic": {
+        "old": 24,
+        "new": 31
+      },
+      "ap": {
+        "old": 1850,
+        "new": 5550
+      },
+      "overkill_ap": {
+        "old": 2775,
+        "new": 8325
+      },
+      "gil": {
+        "old": 620,
+        "new": 1240
+      }
+    },
+    "244": {
+      "hp": {
+        "old": 18000,
+        "new": 54000
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 40680
+      },
+      "strength": {
+        "old": 40,
+        "new": 52
+      },
+      "ap": {
+        "old": 8300,
+        "new": 24900
+      },
+      "overkill_ap": {
+        "old": 12450,
+        "new": 37350
+      },
+      "gil": {
+        "old": 1450,
+        "new": 2900
+      }
+    },
+    "245": {
+      "hp": {
+        "old": 550,
+        "new": 1650
+      },
+      "overkill": {
+        "old": 825,
+        "new": 2475
+      },
+      "strength": {
+        "old": 24,
+        "new": 31
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 300,
+        "new": 600
+      }
+    },
+    "246": {
+      "hp": {
+        "old": 850,
+        "new": 2550
+      },
+      "overkill": {
+        "old": 1275,
+        "new": 3825
+      },
+      "strength": {
+        "old": 30,
+        "new": 39
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 290,
+        "new": 580
+      }
+    },
+    "247": {
+      "hp": {
+        "old": 380,
+        "new": 1140
+      },
+      "overkill": {
+        "old": 570,
+        "new": 1710
+      },
+      "magic": {
+        "old": 29,
+        "new": 38
+      },
+      "ap": {
+        "old": 240,
+        "new": 720
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1440
+      },
+      "gil": {
+        "old": 320,
+        "new": 640
+      }
+    },
+    "99": {
+      "hp": {
+        "old": 99999,
+        "new": 199998
+      },
+      "overkill": {
+        "old": 13560,
+        "new": 27120
+      },
+      "ap": {
+        "old": 40000,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 50000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 20000,
+        "new": 40000
+      }
+    },
+    "100": {
+      "hp": {
+        "old": 999999,
+        "new": 1999998
+      },
+      "overkill": {
+        "old": 66666,
+        "new": 133332
+      },
+      "ap": {
+        "old": 50000,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 60000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 30000,
+        "new": 60000
+      }
+    },
+    "101": {
+      "hp": {
+        "old": 2200,
+        "new": 4400
+      },
+      "overkill": {
+        "old": 600,
+        "new": 1200
+      },
+      "ap": {
+        "old": 8,
+        "new": 24
+      },
+      "overkill_ap": {
+        "old": 12,
+        "new": 36
+      },
+      "gil": {
+        "old": 100,
+        "new": 200
+      }
+    },
+    "102": {
+      "hp": {
+        "old": 3000,
+        "new": 6000
+      },
+      "overkill": {
+        "old": 900,
+        "new": 1800
+      },
+      "ap": {
+        "old": 48,
+        "new": 144
+      },
+      "overkill_ap": {
+        "old": 72,
+        "new": 216
+      },
+      "gil": {
+        "old": 300,
+        "new": 600
+      }
+    },
+    "104": {
+      "hp": {
+        "old": 10000,
+        "new": 20000
+      },
+      "overkill": {
+        "old": 800,
+        "new": 1600
+      },
+      "ap": {
+        "old": 90,
+        "new": 270
+      },
+      "overkill_ap": {
+        "old": 135,
+        "new": 405
+      },
+      "gil": {
+        "old": 970,
+        "new": 1940
+      }
+    },
+    "109": {
+      "hp": {
+        "old": 32767,
+        "new": 65534
+      },
+      "overkill": {
+        "old": 32767,
+        "new": 65534
+      },
+      "ap": {
+        "old": 4200,
+        "new": 12600
+      },
+      "overkill_ap": {
+        "old": 6300,
+        "new": 18900
+      },
+      "gil": {
+        "old": 1000,
+        "new": 2000
+      }
+    },
+    "110": {
+      "hp": {
+        "old": 6000,
+        "new": 12000
+      },
+      "overkill": {
+        "old": 600,
+        "new": 1200
+      },
+      "ap": {
+        "old": 36,
+        "new": 108
+      },
+      "overkill_ap": {
+        "old": 54,
+        "new": 162
+      },
+      "gil": {
+        "old": 580,
+        "new": 1160
+      }
+    },
+    "111": {
+      "hp": {
+        "old": 4000,
+        "new": 8000
+      },
+      "overkill": {
+        "old": 600,
+        "new": 1200
+      },
+      "ap": {
+        "old": 660,
+        "new": 1980
+      },
+      "overkill_ap": {
+        "old": 990,
+        "new": 2970
+      },
+      "gil": {
+        "old": 2400,
+        "new": 4800
+      }
+    },
+    "113": {
+      "hp": {
+        "old": 2000,
+        "new": 4000
+      },
+      "overkill": {
+        "old": 1000,
+        "new": 2000
+      },
+      "ap": {
+        "old": 10,
+        "new": 30
+      },
+      "overkill_ap": {
+        "old": 15,
+        "new": 45
+      },
+      "gil": {
+        "old": 100,
+        "new": 200
+      }
+    },
+    "114": {
+      "hp": {
+        "old": 2000,
+        "new": 4000
+      },
+      "overkill": {
+        "old": 400,
+        "new": 800
+      },
+      "ap": {
+        "old": 12,
+        "new": 36
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 54
+      },
+      "gil": {
+        "old": 115,
+        "new": 230
+      }
+    },
+    "117": {
+      "hp": {
+        "old": 12000,
+        "new": 24000
+      },
+      "overkill": {
+        "old": 800,
+        "new": 1600
+      },
+      "ap": {
+        "old": 400,
+        "new": 1200
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 1800
+      },
+      "gil": {
+        "old": 1000,
+        "new": 2000
+      }
+    },
+    "119": {
+      "hp": {
+        "old": 32000,
+        "new": 64000
+      },
+      "overkill": {
+        "old": 2000,
+        "new": 4000
+      },
+      "ap": {
+        "old": 5400,
+        "new": 16200
+      },
+      "overkill_ap": {
+        "old": 8100,
+        "new": 24300
+      },
+      "gil": {
+        "old": 2600,
+        "new": 5200
+      }
+    },
+    "120": {
+      "hp": {
+        "old": 16384,
+        "new": 32768
+      },
+      "overkill": {
+        "old": 2000,
+        "new": 4000
+      },
+      "ap": {
+        "old": 5800,
+        "new": 17400
+      },
+      "overkill_ap": {
+        "old": 8700,
+        "new": 26100
+      },
+      "gil": {
+        "old": 3000,
+        "new": 6000
+      }
+    },
+    "121": {
+      "hp": {
+        "old": 12000,
+        "new": 24000
+      },
+      "overkill": {
+        "old": 2000,
+        "new": 4000
+      },
+      "ap": {
+        "old": 3240,
+        "new": 9720
+      },
+      "overkill_ap": {
+        "old": 4860,
+        "new": 14580
+      },
+      "gil": {
+        "old": 4000,
+        "new": 8000
+      }
+    },
+    "122": {
+      "hp": {
+        "old": 16000,
+        "new": 32000
+      },
+      "overkill": {
+        "old": 4000,
+        "new": 8000
+      },
+      "ap": {
+        "old": 4400,
+        "new": 13200
+      },
+      "overkill_ap": {
+        "old": 6600,
+        "new": 19800
+      },
+      "gil": {
+        "old": 7000,
+        "new": 14000
+      }
+    },
+    "124": {
+      "hp": {
+        "old": 6000,
+        "new": 12000
+      },
+      "overkill": {
+        "old": 1400,
+        "new": 2800
+      },
+      "ap": {
+        "old": 2000,
+        "new": 6000
+      },
+      "overkill_ap": {
+        "old": 3000,
+        "new": 9000
+      },
+      "gil": {
+        "old": 5000,
+        "new": 10000
+      }
+    },
+    "125": {
+      "hp": {
+        "old": 18000,
+        "new": 36000
+      },
+      "overkill": {
+        "old": 1400,
+        "new": 2800
+      },
+      "ap": {
+        "old": 2500,
+        "new": 7500
+      },
+      "overkill_ap": {
+        "old": 3750,
+        "new": 11250
+      },
+      "gil": {
+        "old": 3000,
+        "new": 6000
+      }
+    },
+    "126": {
+      "hp": {
+        "old": 36000,
+        "new": 72000
+      },
+      "overkill": {
+        "old": 3500,
+        "new": 7000
+      },
+      "ap": {
+        "old": 6300,
+        "new": 18900
+      },
+      "overkill_ap": {
+        "old": 9450,
+        "new": 28350
+      },
+      "gil": {
+        "old": 3500,
+        "new": 7000
+      }
+    },
+    "128": {
+      "hp": {
+        "old": 40000,
+        "new": 80000
+      },
+      "overkill": {
+        "old": 6400,
+        "new": 12800
+      },
+      "ap": {
+        "old": 11000,
+        "new": 33000
+      },
+      "overkill_ap": {
+        "old": 16500,
+        "new": 49500
+      },
+      "gil": {
+        "old": 6500,
+        "new": 13000
+      }
+    },
+    "129": {
+      "hp": {
+        "old": 52000,
+        "new": 104000
+      },
+      "overkill": {
+        "old": 8000,
+        "new": 16000
+      },
+      "ap": {
+        "old": 12000,
+        "new": 36000
+      },
+      "overkill_ap": {
+        "old": 18000,
+        "new": 54000
+      },
+      "gil": {
+        "old": 7000,
+        "new": 14000
+      }
+    },
+    "130": {
+      "hp": {
+        "old": 132000,
+        "new": 264000
+      },
+      "overkill": {
+        "old": 10000,
+        "new": 20000
+      },
+      "ap": {
+        "old": 14000,
+        "new": 42000
+      },
+      "overkill_ap": {
+        "old": 21000,
+        "new": 63000
+      },
+      "gil": {
+        "old": 9000,
+        "new": 18000
+      }
+    },
+    "131": {
+      "hp": {
+        "old": 80000,
+        "new": 160000
+      },
+      "overkill": {
+        "old": 15000,
+        "new": 30000
+      },
+      "ap": {
+        "old": 24000,
+        "new": 65535
+      },
+      "overkill_ap": {
+        "old": 36000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 12000,
+        "new": 24000
+      }
+    },
+    "132": {
+      "hp": {
+        "old": 60000,
+        "new": 120000
+      },
+      "overkill": {
+        "old": 20000,
+        "new": 40000
+      }
+    },
+    "134": {
+      "hp": {
+        "old": 9999,
+        "new": 19998
+      },
+      "overkill": {
+        "old": 2500,
+        "new": 5000
+      },
+      "ap": {
+        "old": 4500,
+        "new": 13500
+      },
+      "overkill_ap": {
+        "old": 6750,
+        "new": 20250
+      },
+      "gil": {
+        "old": 1500,
+        "new": 3000
+      }
+    },
+    "135": {
+      "hp": {
+        "old": 9999,
+        "new": 19998
+      },
+      "overkill": {
+        "old": 2500,
+        "new": 5000
+      },
+      "ap": {
+        "old": 4500,
+        "new": 13500
+      },
+      "overkill_ap": {
+        "old": 6750,
+        "new": 20250
+      },
+      "gil": {
+        "old": 1500,
+        "new": 3000
+      }
+    },
+    "138": {
+      "hp": {
+        "old": 36000,
+        "new": 72000
+      },
+      "overkill": {
+        "old": 3000,
+        "new": 6000
+      },
+      "ap": {
+        "old": 18000,
+        "new": 54000
+      },
+      "overkill_ap": {
+        "old": 27000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 10000,
+        "new": 20000
+      }
+    },
+    "140": {
+      "hp": {
+        "old": 140000,
+        "new": 280000
+      },
+      "overkill": {
+        "old": 16000,
+        "new": 32000
+      },
+      "ap": {
+        "old": 20000,
+        "new": 60000
+      },
+      "overkill_ap": {
+        "old": 30000,
+        "new": 65535
+      },
+      "gil": {
+        "old": 12000,
+        "new": 24000
+      }
+    },
+    "142": {
+      "hp": {
+        "old": 70000,
+        "new": 140000
+      },
+      "overkill": {
+        "old": 3500,
+        "new": 7000
+      },
+      "ap": {
+        "old": 10000,
+        "new": 30000
+      },
+      "overkill_ap": {
+        "old": 15000,
+        "new": 45000
+      },
+      "gil": {
+        "old": 6000,
+        "new": 12000
+      }
+    },
+    "153": {
+      "hp": {
+        "old": 4649,
+        "new": 9298
+      },
+      "overkill": {
+        "old": 800,
+        "new": 1600
+      },
+      "ap": {
+        "old": 40,
+        "new": 120
+      },
+      "overkill_ap": {
+        "old": 60,
+        "new": 180
+      },
+      "gil": {
+        "old": 420,
+        "new": 840
+      }
+    },
+    "158": {
+      "hp": {
+        "old": 1500,
+        "new": 3000
+      },
+      "overkill": {
+        "old": 400,
+        "new": 800
+      },
+      "ap": {
+        "old": 5,
+        "new": 15
+      },
+      "overkill_ap": {
+        "old": 7,
+        "new": 21
+      },
+      "gil": {
+        "old": 50,
+        "new": 100
+      }
+    },
+    "159": {
+      "hp": {
+        "old": 2400,
+        "new": 4800
+      },
+      "overkill": {
+        "old": 1000,
+        "new": 2000
+      }
+    },
+    "176": {
+      "hp": {
+        "old": 99999,
+        "new": 199998
+      },
+      "overkill": {
+        "old": 99999,
+        "new": 199998
+      }
+    },
+    "212": {
+      "hp": {
+        "old": 18000,
+        "new": 36000
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 2864
+      },
+      "ap": {
+        "old": 2000,
+        "new": 6000
+      },
+      "overkill_ap": {
+        "old": 3000,
+        "new": 9000
+      },
+      "gil": {
+        "old": 3000,
+        "new": 6000
+      }
+    },
+    "229": {
+      "hp": {
+        "old": 64000,
+        "new": 128000
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 8120
+      },
+      "ap": {
+        "old": 6600,
+        "new": 19800
+      },
+      "overkill_ap": {
+        "old": 9900,
+        "new": 29700
+      },
+      "gil": {
+        "old": 3500,
+        "new": 7000
+      }
+    },
+    "254": {
+      "hp": {
+        "old": 12000,
+        "new": 24000
+      },
+      "overkill": {
+        "old": 2550,
+        "new": 5100
+      }
+    },
+    "259": {
+      "hp": {
+        "old": 3500,
+        "new": 7000
+      },
+      "overkill": {
+        "old": 560,
+        "new": 1120
+      }
+    },
+    "265": {
+      "hp": {
+        "old": 54000,
+        "new": 108000
+      },
+      "overkill": {
+        "old": 54000,
+        "new": 108000
+      }
+    },
+    "284": {
+      "hp": {
+        "old": 8000,
+        "new": 16000
+      },
+      "overkill": {
+        "old": 2550,
+        "new": 5100
+      }
+    },
+    "285": {
+      "hp": {
+        "old": 6000,
+        "new": 12000
+      },
+      "overkill": {
+        "old": 924,
+        "new": 1848
+      }
+    },
+    "286": {
+      "hp": {
+        "old": 15000,
+        "new": 30000
+      },
+      "overkill": {
+        "old": 1432,
+        "new": 2864
+      }
+    },
+    "287": {
+      "hp": {
+        "old": 20000,
+        "new": 40000
+      },
+      "overkill": {
+        "old": 2550,
+        "new": 5100
+      }
+    },
+    "288": {
+      "hp": {
+        "old": 33000,
+        "new": 66000
+      },
+      "overkill": {
+        "old": 4060,
+        "new": 8120
+      }
+    },
+    "289": {
+      "hp": {
+        "old": 35000,
+        "new": 70000
+      },
+      "overkill": {
+        "old": 35000,
+        "new": 70000
+      }
+    },
+    "290": {
+      "hp": {
+        "old": 48000,
+        "new": 96000
+      },
+      "overkill": {
+        "old": 48000,
+        "new": 96000
+      }
+    },
+    "291": {
+      "hp": {
+        "old": 20000,
+        "new": 40000
+      },
+      "overkill": {
+        "old": 20000,
+        "new": 40000
+      }
+    }
+  }
+}

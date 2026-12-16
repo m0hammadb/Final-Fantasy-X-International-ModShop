@@ -1,0 +1,38 @@
+# Developed by Mohammad Bashirinia — FFX International Mod Studio
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+.build/
+build/
+dist/
+*.spec
+*.log
+*.tmp
+*.partial
+.DS_Store
+Thumbs.db
+# Do not publish games, patches built from proprietary assets, saves, memory dumps
+*.iso
+*.ISO
+*.bin
+*.img
+*.cue
+*.chd
+*.cso
+*.zso
+*.elf
+*.pnach
+*.ps2
+*.p2s
+*.sav
+*.bak
+ffx_header.bin
+ffx_candidate_data.zip
+ffx_monsters.csv
+# Scenario files in Examples are intentionally tracked.

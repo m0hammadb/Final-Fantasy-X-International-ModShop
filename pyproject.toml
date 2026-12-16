@@ -1,0 +1,23 @@
+[project]
+name = "ffx-international-mod-studio"
+version = "2.1.0"
+description = "Offline scenario editor and static randomizer for Final Fantasy X International (Japan) PS2"
+authors = [{ name = "Mohammad Bashirinia" }]
+requires-python = ">=3.10"
+license = "MIT"
+keywords = ["final-fantasy-x", "ps2", "pcsx2", "game-modding", "randomizer", "modding-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+]
+
+[project.urls]
+# Add your GitHub repository URL after publishing.
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]

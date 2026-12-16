@@ -1,0 +1,1880 @@
+{
+  "format": "ffx-international-studio/1",
+  "table_sha": "96e1e4aa504583a4bd9596a199c1f476f5e7b036cf17e3a608d61156557d31a1",
+  "name": "Fortune Fusion",
+  "notes": "v2 seeded randomizer example. Preview and validate the original ISO before building.",
+  "extended_randomizer": {
+    "version": 1,
+    "seed": 314,
+    "ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      94,
+      95,
+      96,
+      97,
+      98,
+      181,
+      182,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      207,
+      208,
+      209,
+      210,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      223,
+      224,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247
+    ],
+    "modules": {
+      "gear": "Very Excellent",
+      "items": "Mixed \u2022 all tiers",
+      "steal": "Mixed \u2022 all tiers",
+      "shops": "Very Poor",
+      "gearshops": "Very Excellent",
+      "prices": "Poor",
+      "customize": "Excellent"
+    },
+    "expanded": false
+  },
+  "edits": {
+    "1": {
+      "overkill": {
+        "old": 360,
+        "new": 878
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 136
+      },
+      "ap": {
+        "old": 20,
+        "new": 4
+      }
+    },
+    "2": {
+      "overkill": {
+        "old": 600,
+        "new": 7499
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 102
+      },
+      "ap": {
+        "old": 48,
+        "new": 7
+      }
+    },
+    "3": {
+      "overkill": {
+        "old": 870,
+        "new": 4886
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 16225
+      },
+      "ap": {
+        "old": 240,
+        "new": 1565
+      }
+    },
+    "4": {
+      "overkill": {
+        "old": 1065,
+        "new": 3922
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 295
+      },
+      "ap": {
+        "old": 300,
+        "new": 51
+      }
+    },
+    "5": {
+      "overkill": {
+        "old": 2925,
+        "new": 2091
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 1034
+      },
+      "ap": {
+        "old": 480,
+        "new": 84
+      }
+    },
+    "6": {
+      "overkill": {
+        "old": 220,
+        "new": 370
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 3360
+      },
+      "ap": {
+        "old": 32,
+        "new": 530
+      }
+    },
+    "7": {
+      "overkill": {
+        "old": 300,
+        "new": 1594
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 7830
+      },
+      "ap": {
+        "old": 92,
+        "new": 235
+      }
+    },
+    "8": {
+      "overkill": {
+        "old": 1320,
+        "new": 3539
+      },
+      "overkill_ap": {
+        "old": 1540,
+        "new": 65535
+      },
+      "ap": {
+        "old": 770,
+        "new": 14730
+      }
+    },
+    "9": {
+      "overkill": {
+        "old": 188,
+        "new": 930
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 90
+      },
+      "ap": {
+        "old": 2,
+        "new": 5
+      }
+    },
+    "10": {
+      "overkill": {
+        "old": 240,
+        "new": 1091
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 1852
+      },
+      "ap": {
+        "old": 20,
+        "new": 110
+      }
+    },
+    "11": {
+      "overkill": {
+        "old": 360,
+        "new": 5418
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 702
+      },
+      "ap": {
+        "old": 48,
+        "new": 8
+      }
+    },
+    "12": {
+      "overkill": {
+        "old": 600,
+        "new": 1115
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 1277
+      },
+      "ap": {
+        "old": 300,
+        "new": 125
+      }
+    },
+    "13": {
+      "overkill": {
+        "old": 675,
+        "new": 1776
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 25296
+      },
+      "ap": {
+        "old": 310,
+        "new": 1956
+      }
+    },
+    "14": {
+      "overkill": {
+        "old": 1500,
+        "new": 4865
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 45048
+      },
+      "ap": {
+        "old": 480,
+        "new": 2062
+      }
+    },
+    "15": {
+      "overkill": {
+        "old": 2700,
+        "new": 9561
+      },
+      "overkill_ap": {
+        "old": 1640,
+        "new": 65535
+      },
+      "ap": {
+        "old": 820,
+        "new": 6890
+      }
+    },
+    "16": {
+      "overkill": {
+        "old": 473,
+        "new": 2671
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 1
+      },
+      "ap": {
+        "old": 2,
+        "new": 0
+      }
+    },
+    "17": {
+      "overkill": {
+        "old": 675,
+        "new": 1414
+      },
+      "ap": {
+        "old": 24,
+        "new": 112
+      }
+    },
+    "18": {
+      "overkill": {
+        "old": 900,
+        "new": 2162
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 4825
+      },
+      "ap": {
+        "old": 48,
+        "new": 55
+      }
+    },
+    "19": {
+      "overkill": {
+        "old": 2025,
+        "new": 1485
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 39755
+      },
+      "ap": {
+        "old": 300,
+        "new": 2010
+      }
+    },
+    "20": {
+      "overkill": {
+        "old": 2250,
+        "new": 12086
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 1429
+      },
+      "ap": {
+        "old": 480,
+        "new": 124
+      }
+    },
+    "21": {
+      "overkill": {
+        "old": 19200,
+        "new": 26499
+      },
+      "overkill_ap": {
+        "old": 7500,
+        "new": 65535
+      },
+      "ap": {
+        "old": 3750,
+        "new": 65535
+      }
+    },
+    "22": {
+      "overkill": {
+        "old": 210,
+        "new": 509
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 1932
+      },
+      "ap": {
+        "old": 9,
+        "new": 24
+      }
+    },
+    "23": {
+      "overkill": {
+        "old": 270,
+        "new": 1357
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 112
+      },
+      "ap": {
+        "old": 24,
+        "new": 37
+      }
+    },
+    "24": {
+      "overkill": {
+        "old": 300,
+        "new": 2254
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 3690
+      },
+      "ap": {
+        "old": 32,
+        "new": 245
+      }
+    },
+    "25": {
+      "overkill": {
+        "old": 405,
+        "new": 289
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 6665
+      },
+      "ap": {
+        "old": 92,
+        "new": 1345
+      }
+    },
+    "26": {
+      "overkill": {
+        "old": 555,
+        "new": 1630
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 8513
+      },
+      "ap": {
+        "old": 240,
+        "new": 277
+      }
+    },
+    "27": {
+      "overkill": {
+        "old": 1350,
+        "new": 253
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 23642
+      },
+      "ap": {
+        "old": 810,
+        "new": 2103
+      }
+    },
+    "28": {
+      "overkill": {
+        "old": 143,
+        "new": 322
+      },
+      "overkill_ap": {
+        "old": 4,
+        "new": 468
+      },
+      "ap": {
+        "old": 2,
+        "new": 48
+      }
+    },
+    "29": {
+      "overkill": {
+        "old": 300,
+        "new": 985
+      },
+      "overkill_ap": {
+        "old": 96,
+        "new": 860
+      },
+      "ap": {
+        "old": 48,
+        "new": 72
+      }
+    },
+    "30": {
+      "overkill": {
+        "old": 645,
+        "new": 246
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 1776
+      },
+      "ap": {
+        "old": 310,
+        "new": 1192
+      }
+    },
+    "31": {
+      "overkill": {
+        "old": 165,
+        "new": 1524
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 107
+      },
+      "ap": {
+        "old": 9,
+        "new": 21
+      }
+    },
+    "32": {
+      "overkill": {
+        "old": 300,
+        "new": 608
+      },
+      "overkill_ap": {
+        "old": 80,
+        "new": 15804
+      },
+      "ap": {
+        "old": 40,
+        "new": 504
+      }
+    },
+    "33": {
+      "overkill": {
+        "old": 540,
+        "new": 2525
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 65535
+      },
+      "ap": {
+        "old": 240,
+        "new": 10032
+      }
+    },
+    "34": {
+      "overkill": {
+        "old": 1050,
+        "new": 1561
+      },
+      "overkill_ap": {
+        "old": 960,
+        "new": 65535
+      },
+      "ap": {
+        "old": 480,
+        "new": 1040
+      }
+    },
+    "35": {
+      "overkill": {
+        "old": 210,
+        "new": 648
+      },
+      "overkill_ap": {
+        "old": 42,
+        "new": 5244
+      },
+      "ap": {
+        "old": 21,
+        "new": 600
+      }
+    },
+    "36": {
+      "overkill": {
+        "old": 345,
+        "new": 1800
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 54348
+      },
+      "ap": {
+        "old": 92,
+        "new": 3552
+      }
+    },
+    "37": {
+      "overkill": {
+        "old": 465,
+        "new": 4621
+      },
+      "overkill_ap": {
+        "old": 600,
+        "new": 9796
+      },
+      "ap": {
+        "old": 300,
+        "new": 875
+      }
+    },
+    "38": {
+      "overkill": {
+        "old": 4200,
+        "new": 41867
+      },
+      "overkill_ap": {
+        "old": 4400,
+        "new": 65535
+      },
+      "ap": {
+        "old": 2200,
+        "new": 10642
+      }
+    },
+    "39": {
+      "overkill": {
+        "old": 1170,
+        "new": 4497
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 393
+      },
+      "ap": {
+        "old": 20,
+        "new": 36
+      }
+    },
+    "40": {
+      "overkill": {
+        "old": 6000,
+        "new": 18267
+      },
+      "overkill_ap": {
+        "old": 1960,
+        "new": 29227
+      },
+      "ap": {
+        "old": 980,
+        "new": 1764
+      }
+    },
+    "45": {
+      "overkill": {
+        "old": 1432,
+        "new": 5711
+      },
+      "overkill_ap": {
+        "old": 1800,
+        "new": 65535
+      },
+      "ap": {
+        "old": 1200,
+        "new": 5520
+      }
+    },
+    "46": {
+      "overkill": {
+        "old": 1432,
+        "new": 6333
+      },
+      "overkill_ap": {
+        "old": 3000,
+        "new": 65535
+      },
+      "ap": {
+        "old": 2000,
+        "new": 50964
+      }
+    },
+    "47": {
+      "overkill": {
+        "old": 13560,
+        "new": 77949
+      },
+      "overkill_ap": {
+        "old": 33000,
+        "new": 65535
+      },
+      "ap": {
+        "old": 22000,
+        "new": 65535
+      }
+    },
+    "48": {
+      "overkill": {
+        "old": 4060,
+        "new": 15164
+      },
+      "overkill_ap": {
+        "old": 4050,
+        "new": 7093
+      },
+      "ap": {
+        "old": 2700,
+        "new": 8242
+      }
+    },
+    "49": {
+      "overkill": {
+        "old": 8848,
+        "new": 14783
+      },
+      "overkill_ap": {
+        "old": 9000,
+        "new": 28865
+      },
+      "ap": {
+        "old": 6000,
+        "new": 14013
+      }
+    },
+    "50": {
+      "overkill": {
+        "old": 4060,
+        "new": 34643
+      },
+      "overkill_ap": {
+        "old": 2175,
+        "new": 34840
+      },
+      "ap": {
+        "old": 1450,
+        "new": 14090
+      }
+    },
+    "51": {
+      "overkill": {
+        "old": 2108,
+        "new": 28210
+      },
+      "overkill_ap": {
+        "old": 975,
+        "new": 1557
+      },
+      "ap": {
+        "old": 650,
+        "new": 342
+      }
+    },
+    "52": {
+      "overkill": {
+        "old": 7500,
+        "new": 55076
+      },
+      "overkill_ap": {
+        "old": 1095,
+        "new": 7472
+      },
+      "ap": {
+        "old": 730,
+        "new": 3118
+      }
+    },
+    "53": {
+      "overkill": {
+        "old": 2108,
+        "new": 5823
+      },
+      "overkill_ap": {
+        "old": 1245,
+        "new": 8081
+      },
+      "ap": {
+        "old": 830,
+        "new": 250
+      }
+    },
+    "54": {
+      "overkill": {
+        "old": 7500,
+        "new": 109101
+      },
+      "overkill_ap": {
+        "old": 900,
+        "new": 2640
+      },
+      "ap": {
+        "old": 600,
+        "new": 205
+      }
+    },
+    "55": {
+      "overkill": {
+        "old": 560,
+        "new": 1219
+      },
+      "overkill_ap": {
+        "old": 63,
+        "new": 2065
+      },
+      "ap": {
+        "old": 42,
+        "new": 410
+      }
+    },
+    "56": {
+      "overkill": {
+        "old": 4060,
+        "new": 42332
+      },
+      "overkill_ap": {
+        "old": 1980,
+        "new": 7840
+      },
+      "ap": {
+        "old": 1320,
+        "new": 97
+      }
+    },
+    "57": {
+      "overkill": {
+        "old": 6972,
+        "new": 2059
+      },
+      "overkill_ap": {
+        "old": 3900,
+        "new": 65535
+      },
+      "ap": {
+        "old": 2600,
+        "new": 52404
+      }
+    },
+    "59": {
+      "overkill": {
+        "old": 383,
+        "new": 4202
+      },
+      "overkill_ap": {
+        "old": 48,
+        "new": 11
+      },
+      "ap": {
+        "old": 24,
+        "new": 30
+      }
+    },
+    "60": {
+      "overkill": {
+        "old": 413,
+        "new": 1538
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 807
+      },
+      "ap": {
+        "old": 32,
+        "new": 51
+      }
+    },
+    "61": {
+      "overkill": {
+        "old": 668,
+        "new": 8805
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 1670
+      },
+      "ap": {
+        "old": 92,
+        "new": 144
+      }
+    },
+    "62": {
+      "overkill": {
+        "old": 1020,
+        "new": 17160
+      },
+      "overkill_ap": {
+        "old": 620,
+        "new": 2095
+      },
+      "ap": {
+        "old": 310,
+        "new": 167
+      }
+    },
+    "63": {
+      "overkill": {
+        "old": 3000,
+        "new": 39656
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 6563
+      },
+      "ap": {
+        "old": 810,
+        "new": 792
+      }
+    },
+    "64": {
+      "overkill": {
+        "old": 4060,
+        "new": 23431
+      },
+      "overkill_ap": {
+        "old": 3300,
+        "new": 41729
+      },
+      "ap": {
+        "old": 2200,
+        "new": 6345
+      }
+    },
+    "65": {
+      "overkill": {
+        "old": 13560,
+        "new": 187632
+      },
+      "overkill_ap": {
+        "old": 31500,
+        "new": 27419
+      },
+      "ap": {
+        "old": 21000,
+        "new": 3371
+      }
+    },
+    "66": {
+      "overkill": {
+        "old": 4060,
+        "new": 6568
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 28798
+      },
+      "ap": {
+        "old": 1080,
+        "new": 8258
+      }
+    },
+    "67": {
+      "overkill": {
+        "old": 6972,
+        "new": 15978
+      },
+      "overkill_ap": {
+        "old": 2790,
+        "new": 57962
+      },
+      "ap": {
+        "old": 1860,
+        "new": 3255
+      }
+    },
+    "77": {
+      "overkill": {
+        "old": 450,
+        "new": 1607
+      },
+      "overkill_ap": {
+        "old": 18,
+        "new": 365
+      },
+      "ap": {
+        "old": 9,
+        "new": 75
+      }
+    },
+    "78": {
+      "overkill": {
+        "old": 585,
+        "new": 83
+      },
+      "overkill_ap": {
+        "old": 40,
+        "new": 2185
+      },
+      "ap": {
+        "old": 20,
+        "new": 90
+      }
+    },
+    "79": {
+      "overkill": {
+        "old": 675,
+        "new": 3570
+      },
+      "overkill_ap": {
+        "old": 64,
+        "new": 9396
+      },
+      "ap": {
+        "old": 32,
+        "new": 156
+      }
+    },
+    "80": {
+      "overkill": {
+        "old": 1800,
+        "new": 384
+      },
+      "overkill_ap": {
+        "old": 184,
+        "new": 26310
+      },
+      "ap": {
+        "old": 92,
+        "new": 1285
+      }
+    },
+    "81": {
+      "overkill": {
+        "old": 2250,
+        "new": 3843
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 49545
+      },
+      "ap": {
+        "old": 240,
+        "new": 1175
+      }
+    },
+    "82": {
+      "overkill": {
+        "old": 2700,
+        "new": 35690
+      },
+      "overkill_ap": {
+        "old": 1620,
+        "new": 6310
+      },
+      "ap": {
+        "old": 810,
+        "new": 262
+      }
+    },
+    "83": {
+      "overkill": {
+        "old": 11400,
+        "new": 76540
+      },
+      "overkill_ap": {
+        "old": 6300,
+        "new": 65535
+      },
+      "ap": {
+        "old": 3150,
+        "new": 3410
+      }
+    },
+    "84": {
+      "overkill": {
+        "old": 4060,
+        "new": 32528
+      },
+      "overkill_ap": {
+        "old": 1455,
+        "new": 30668
+      },
+      "ap": {
+        "old": 970,
+        "new": 1248
+      }
+    },
+    "85": {
+      "overkill": {
+        "old": 6972,
+        "new": 17815
+      },
+      "overkill_ap": {
+        "old": 9810,
+        "new": 65535
+      },
+      "ap": {
+        "old": 6540,
+        "new": 65535
+      }
+    },
+    "86": {
+      "overkill": {
+        "old": 13560,
+        "new": 264663
+      },
+      "overkill_ap": {
+        "old": 25200,
+        "new": 9830
+      },
+      "ap": {
+        "old": 16800,
+        "new": 1452
+      }
+    },
+    "87": {
+      "overkill": {
+        "old": 1432,
+        "new": 519
+      },
+      "overkill_ap": {
+        "old": 1830,
+        "new": 65535
+      },
+      "ap": {
+        "old": 1220,
+        "new": 3968
+      }
+    },
+    "88": {
+      "overkill": {
+        "old": 4060,
+        "new": 3930
+      },
+      "overkill_ap": {
+        "old": 1800,
+        "new": 65535
+      },
+      "ap": {
+        "old": 1200,
+        "new": 48828
+      }
+    },
+    "89": {
+      "overkill": {
+        "old": 4060,
+        "new": 16266
+      },
+      "overkill_ap": {
+        "old": 1950,
+        "new": 61
+      },
+      "ap": {
+        "old": 1300,
+        "new": 2047
+      }
+    },
+    "90": {
+      "overkill": {
+        "old": 13560,
+        "new": 11614
+      },
+      "overkill_ap": {
+        "old": 9750,
+        "new": 9830
+      },
+      "ap": {
+        "old": 6500,
+        "new": 2484
+      }
+    },
+    "91": {
+      "overkill": {
+        "old": 1432,
+        "new": 4486
+      },
+      "overkill_ap": {
+        "old": 465,
+        "new": 40740
+      },
+      "ap": {
+        "old": 310,
+        "new": 4460
+      }
+    },
+    "94": {
+      "overkill": {
+        "old": 5550,
+        "new": 13094
+      },
+      "overkill_ap": {
+        "old": 1245,
+        "new": 65535
+      },
+      "ap": {
+        "old": 830,
+        "new": 15770
+      }
+    },
+    "95": {
+      "overkill": {
+        "old": 13560,
+        "new": 11238
+      },
+      "overkill_ap": {
+        "old": 16500,
+        "new": 65535
+      },
+      "ap": {
+        "old": 11000,
+        "new": 65535
+      }
+    },
+    "96": {
+      "overkill": {
+        "old": 1432,
+        "new": 5102
+      },
+      "overkill_ap": {
+        "old": 810,
+        "new": 8984
+      },
+      "ap": {
+        "old": 540,
+        "new": 360
+      }
+    },
+    "97": {
+      "overkill": {
+        "old": 4060,
+        "new": 1521
+      },
+      "overkill_ap": {
+        "old": 1230,
+        "new": 65535
+      },
+      "ap": {
+        "old": 820,
+        "new": 35976
+      }
+    },
+    "98": {
+      "overkill": {
+        "old": 5384,
+        "new": 4740
+      },
+      "overkill_ap": {
+        "old": 1425,
+        "new": 65535
+      },
+      "ap": {
+        "old": 950,
+        "new": 1545
+      }
+    },
+    "181": {
+      "overkill": {
+        "old": 924,
+        "new": 6927
+      },
+      "overkill_ap": {
+        "old": 1200,
+        "new": 4136
+      },
+      "ap": {
+        "old": 800,
+        "new": 101
+      }
+    },
+    "182": {
+      "overkill": {
+        "old": 13560,
+        "new": 42657
+      },
+      "overkill_ap": {
+        "old": 11700,
+        "new": 65535
+      },
+      "ap": {
+        "old": 7800,
+        "new": 65535
+      }
+    },
+    "184": {
+      "overkill": {
+        "old": 13560,
+        "new": 63020
+      },
+      "overkill_ap": {
+        "old": 11700,
+        "new": 65535
+      },
+      "ap": {
+        "old": 7800,
+        "new": 65535
+      }
+    },
+    "185": {
+      "overkill": {
+        "old": 924,
+        "new": 378
+      },
+      "overkill_ap": {
+        "old": 210,
+        "new": 2640
+      },
+      "ap": {
+        "old": 140,
+        "new": 221
+      }
+    },
+    "186": {
+      "overkill": {
+        "old": 4060,
+        "new": 1089
+      },
+      "overkill_ap": {
+        "old": 2070,
+        "new": 65535
+      },
+      "ap": {
+        "old": 1380,
+        "new": 6840
+      }
+    },
+    "187": {
+      "overkill": {
+        "old": 11036,
+        "new": 218450
+      },
+      "overkill_ap": {
+        "old": 18750,
+        "new": 9830
+      },
+      "ap": {
+        "old": 12500,
+        "new": 4635
+      }
+    },
+    "188": {
+      "overkill": {
+        "old": 11036,
+        "new": 72339
+      },
+      "overkill_ap": {
+        "old": 29250,
+        "new": 65535
+      },
+      "ap": {
+        "old": 19500,
+        "new": 55451
+      }
+    },
+    "189": {
+      "overkill": {
+        "old": 924,
+        "new": 641
+      },
+      "overkill_ap": {
+        "old": 270,
+        "new": 790
+      },
+      "ap": {
+        "old": 180,
+        "new": 292
+      }
+    },
+    "190": {
+      "overkill": {
+        "old": 5384,
+        "new": 41248
+      },
+      "overkill_ap": {
+        "old": 9345,
+        "new": 65535
+      },
+      "ap": {
+        "old": 6230,
+        "new": 10536
+      }
+    },
+    "191": {
+      "overkill": {
+        "old": 2108,
+        "new": 3484
+      },
+      "overkill_ap": {
+        "old": 2805,
+        "new": 65535
+      },
+      "ap": {
+        "old": 1870,
+        "new": 1150
+      }
+    },
+    "192": {
+      "overkill": {
+        "old": 5550,
+        "new": 37685
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 65535
+      },
+      "ap": {
+        "old": 3200,
+        "new": 8430
+      }
+    },
+    "193": {
+      "overkill": {
+        "old": 560,
+        "new": 1310
+      },
+      "overkill_ap": {
+        "old": 44,
+        "new": 4920
+      },
+      "ap": {
+        "old": 22,
+        "new": 350
+      }
+    },
+    "194": {
+      "overkill": {
+        "old": 5384,
+        "new": 7129
+      },
+      "overkill_ap": {
+        "old": 2700,
+        "new": 9032
+      },
+      "ap": {
+        "old": 1350,
+        "new": 4834
+      }
+    },
+    "195": {
+      "overkill": {
+        "old": 2108,
+        "new": 27469
+      },
+      "overkill_ap": {
+        "old": 2805,
+        "new": 29491
+      },
+      "ap": {
+        "old": 1870,
+        "new": 1317
+      }
+    },
+    "196": {
+      "overkill": {
+        "old": 8848,
+        "new": 67445
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 29491
+      },
+      "ap": {
+        "old": 3200,
+        "new": 1972
+      }
+    },
+    "197": {
+      "overkill": {
+        "old": 2100,
+        "new": 14708
+      },
+      "overkill_ap": {
+        "old": 840,
+        "new": 14115
+      },
+      "ap": {
+        "old": 420,
+        "new": 3740
+      }
+    },
+    "198": {
+      "overkill": {
+        "old": 4950,
+        "new": 21458
+      },
+      "overkill_ap": {
+        "old": 2400,
+        "new": 40528
+      },
+      "ap": {
+        "old": 1200,
+        "new": 2428
+      }
+    },
+    "199": {
+      "overkill": {
+        "old": 2100,
+        "new": 485
+      },
+      "overkill_ap": {
+        "old": 840,
+        "new": 9094
+      },
+      "ap": {
+        "old": 420,
+        "new": 730
+      }
+    },
+    "200": {
+      "overkill": {
+        "old": 4950,
+        "new": 6648
+      },
+      "overkill_ap": {
+        "old": 2400,
+        "new": 65535
+      },
+      "ap": {
+        "old": 1200,
+        "new": 20355
+      }
+    },
+    "207": {
+      "overkill": {
+        "old": 750,
+        "new": 7257
+      },
+      "overkill_ap": {
+        "old": 525,
+        "new": 6098
+      },
+      "ap": {
+        "old": 350,
+        "new": 44
+      }
+    },
+    "208": {
+      "overkill": {
+        "old": 1200,
+        "new": 9657
+      },
+      "overkill_ap": {
+        "old": 12000,
+        "new": 65535
+      },
+      "ap": {
+        "old": 8000,
+        "new": 48360
+      }
+    },
+    "209": {
+      "overkill": {
+        "old": 924,
+        "new": 9886
+      },
+      "overkill_ap": {
+        "old": 393,
+        "new": 2920
+      },
+      "ap": {
+        "old": 262,
+        "new": 870
+      }
+    },
+    "210": {
+      "overkill": {
+        "old": 13560,
+        "new": 58790
+      },
+      "overkill_ap": {
+        "old": 26250,
+        "new": 29491
+      },
+      "ap": {
+        "old": 17500,
+        "new": 29102
+      }
+    },
+    "214": {
+      "overkill": {
+        "old": 810,
+        "new": 7341
+      },
+      "overkill_ap": {
+        "old": 88,
+        "new": 6358
+      },
+      "ap": {
+        "old": 44,
+        "new": 212
+      }
+    },
+    "215": {
+      "overkill": {
+        "old": 4060,
+        "new": 10424
+      },
+      "overkill_ap": {
+        "old": 1660,
+        "new": 65535
+      },
+      "ap": {
+        "old": 830,
+        "new": 32544
+      }
+    },
+    "216": {
+      "overkill": {
+        "old": 11100,
+        "new": 46413
+      },
+      "overkill_ap": {
+        "old": 4800,
+        "new": 65535
+      },
+      "ap": {
+        "old": 2400,
+        "new": 35580
+      }
+    },
+    "217": {
+      "overkill": {
+        "old": 1432,
+        "new": 9170
+      },
+      "overkill_ap": {
+        "old": 780,
+        "new": 18740
+      },
+      "ap": {
+        "old": 520,
+        "new": 8800
+      }
+    },
+    "218": {
+      "overkill": {
+        "old": 13560,
+        "new": 114363
+      },
+      "overkill_ap": {
+        "old": 6400,
+        "new": 51760
+      },
+      "ap": {
+        "old": 3200,
+        "new": 21128
+      }
+    },
+    "219": {
+      "overkill": {
+        "old": 13560,
+        "new": 12823
+      },
+      "overkill_ap": {
+        "old": 8600,
+        "new": 65535
+      },
+      "ap": {
+        "old": 4300,
+        "new": 53340
+      }
+    },
+    "220": {
+      "overkill": {
+        "old": 13560,
+        "new": 53960
+      },
+      "overkill_ap": {
+        "old": 6200,
+        "new": 65535
+      },
+      "ap": {
+        "old": 3100,
+        "new": 47265
+      }
+    },
+    "221": {
+      "overkill": {
+        "old": 1432,
+        "new": 7922
+      },
+      "overkill_ap": {
+        "old": 1080,
+        "new": 12427
+      },
+      "ap": {
+        "old": 540,
+        "new": 817
+      }
+    },
+    "223": {
+      "overkill": {
+        "old": 4060,
+        "new": 19726
+      },
+      "overkill_ap": {
+        "old": 9750,
+        "new": 65535
+      },
+      "ap": {
+        "old": 6500,
+        "new": 65535
+      }
+    },
+    "224": {
+      "overkill": {
+        "old": 13560,
+        "new": 52624
+      },
+      "overkill_ap": {
+        "old": 30000,
+        "new": 65535
+      },
+      "ap": {
+        "old": 20000,
+        "new": 55279
+      }
+    },
+    "239": {
+      "overkill": {
+        "old": 11775,
+        "new": 71349
+      },
+      "overkill_ap": {
+        "old": 10000,
+        "new": 29491
+      },
+      "ap": {
+        "old": 5000,
+        "new": 1305
+      }
+    },
+    "240": {
+      "overkill": {
+        "old": 13560,
+        "new": 36379
+      },
+      "overkill_ap": {
+        "old": 10600,
+        "new": 65535
+      },
+      "ap": {
+        "old": 5300,
+        "new": 27135
+      }
+    },
+    "241": {
+      "overkill": {
+        "old": 3038,
+        "new": 57917
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 1081
+      },
+      "ap": {
+        "old": 240,
+        "new": 48
+      }
+    },
+    "242": {
+      "overkill": {
+        "old": 10050,
+        "new": 15340
+      },
+      "overkill_ap": {
+        "old": 14200,
+        "new": 9830
+      },
+      "ap": {
+        "old": 7100,
+        "new": 562
+      }
+    },
+    "243": {
+      "overkill": {
+        "old": 2108,
+        "new": 28961
+      },
+      "overkill_ap": {
+        "old": 2775,
+        "new": 29491
+      },
+      "ap": {
+        "old": 1850,
+        "new": 354
+      }
+    },
+    "244": {
+      "overkill": {
+        "old": 13560,
+        "new": 248752
+      },
+      "overkill_ap": {
+        "old": 12450,
+        "new": 9830
+      },
+      "ap": {
+        "old": 8300,
+        "new": 486
+      }
+    },
+    "245": {
+      "overkill": {
+        "old": 825,
+        "new": 8740
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 5409
+      },
+      "ap": {
+        "old": 240,
+        "new": 54
+      }
+    },
+    "246": {
+      "overkill": {
+        "old": 1275,
+        "new": 2562
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 122
+      },
+      "ap": {
+        "old": 240,
+        "new": 2188
+      }
+    },
+    "247": {
+      "overkill": {
+        "old": 570,
+        "new": 717
+      },
+      "overkill_ap": {
+        "old": 480,
+        "new": 65535
+      },
+      "ap": {
+        "old": 240,
+        "new": 6432
+      }
+    }
+  }
+}
